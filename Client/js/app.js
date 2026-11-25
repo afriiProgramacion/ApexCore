@@ -250,21 +250,19 @@ function actualizarContador(textarea) {
   if (contador) contador.textContent = textarea.value.length;
 }
 
-function cargarCookieContacto() {
-  const cookies = document.cookie.split('; ').reduce((acc, c) => {
-    const [k, v] = c.split('=');
-    acc[k] = decodeURIComponent(v);
-    return acc;
-  }, {});
-  if (cookies.contacto_nombre) $('#con-nombre').value = cookies.contacto_nombre;
-  if (cookies.contacto_email) $('#con-email').value = cookies.contacto_email;
+const CLAVE_CONTACTO = 'app_contacto_recordar';
+
+function cargarContactoGuardado() {
+  const datos = localStorage.getItem(CLAVE_CONTACTO);
+  if (datos) {
+    const { nombre, email } = JSON.parse(datos);
+    if (nombre) $('#con-nombre').value = nombre;
+    if (email) $('#con-email').value = email;
+  }
 }
 
-function guardarCookieContacto(nombre, email) {
-  const expiracion = new Date();
-  expiracion.setFullYear(expiracion.getFullYear() + 1);
-  document.cookie = `contacto_nombre=${encodeURIComponent(nombre)}; expires=${expiracion.toUTCString()}; path=/; SameSite=Lax`;
-  document.cookie = `contacto_email=${encodeURIComponent(email)}; expires=${expiracion.toUTCString()}; path=/; SameSite=Lax`;
+function guardarContacto(nombre, email) {
+  localStorage.setItem(CLAVE_CONTACTO, JSON.stringify({ nombre, email }));
 }
 
 function formularioARegistro(form) {
@@ -357,7 +355,7 @@ function vaciarFormularioContacto() {
 function guardarMensaje(form) {
   const datos = formularioAMensaje(form);
   crear('mensajes', datos);
-  guardarCookieContacto(datos.nombre, datos.email);
+  guardarContacto(datos.nombre, datos.email);
   vaciarFormularioContacto();
   renderizarMensajes();
 }
@@ -432,7 +430,7 @@ function init() {
   inicializarValidacionRegistro();
   inicializarValidacionContacto();
   inicializarDelegacion();
-  cargarCookieContacto();
+  cargarContactoGuardado();
   renderizarUsuarios();
   renderizarMensajes();
   mostrarVista('registro');
