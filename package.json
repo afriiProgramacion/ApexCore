@@ -1,0 +1,23 @@
+{
+  "name": "apexcore",
+  "version": "1.0.0",
+  "description": "El backlog está dividido en bloques de prioridad (de lo imprescindible para que la aplicación arranque y aporte valor, hasta las mejoras secundarias). Cada ítem es una pieza funcional atómica que puede desarrollarse en pocos días y probarse de forma aislada.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afriiProgramacion/ApexCore.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/afriiProgramacion/ApexCore/issues"
+  },
+  "homepage": "https://github.com/afriiProgramacion/ApexCore#readme",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+  
+}
