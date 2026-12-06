@@ -1,0 +1,29 @@
+
+scss/
+│
+├── main.scss
+│
+├── settings/
+│   ├── _variables.scss
+│   └── _mixins.scss
+│
+├── base/
+│   ├── _reset.scss
+│   ├── _typography.scss
+│   └── _base.scss
+│
+├── layout/
+│   ├── _header.scss
+│   ├── _sidebar.scss
+│   ├── _footer.scss
+│   └── _container.scss
+│
+├── components/
+│   ├── _buttons.scss
+│   ├── _cards.scss
+│   ├── _navigation.scss
+│   └── _forms.scss
+│
+└── utilities/
+    ├── _helpers.scss
+    └── _spacing.scss

@@ -1,0 +1,49 @@
+@use "../settings/variables" as *;
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin-top: 0;
+    margin-bottom: $apexcore-space-16;
+    font-weight: $apexcore-font-weight-semibold;
+    color: $apexcore-text-primary;
+    line-height: 1.4;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: $apexcore-space-16;
+    color: $apexcore-text-secondary;
+    line-height: 1.6;
+}
+
+ul,
+ol {
+    margin-top: 0;
+    margin-bottom: $apexcore-space-16;
+    padding-left: $apexcore-space-24;
+}
+
+ul li,
+ol li {
+    margin-bottom: $apexcore-space-8;
+    color: $apexcore-text-secondary;
+}
+
+a {
+    color: $apexcore-action-primary;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: $apexcore-action-hover;
+    text-decoration: underline;
+}
+
+section {
+    margin-bottom: $apexcore-space-40;
+}

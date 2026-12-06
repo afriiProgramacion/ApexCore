@@ -1,0 +1,77 @@
+@use "../settings/variables" as *;
+
+.m-0 { margin: 0; }
+.m-4 { margin: $apexcore-space-4; }
+.m-8 { margin: $apexcore-space-8; }
+.m-16 { margin: $apexcore-space-16; }
+.m-24 { margin: $apexcore-space-24; }
+.m-32 { margin: $apexcore-space-32; }
+
+.mt-0 { margin-top: 0; }
+.mt-4 { margin-top: $apexcore-space-4; }
+.mt-8 { margin-top: $apexcore-space-8; }
+.mt-16 { margin-top: $apexcore-space-16; }
+.mt-24 { margin-top: $apexcore-space-24; }
+.mt-32 { margin-top: $apexcore-space-32; }
+.mt-40 { margin-top: $apexcore-space-40; }
+.mt-48 { margin-top: $apexcore-space-48; }
+.mt-64 { margin-top: $apexcore-space-64; }
+
+.mr-8 { margin-right: $apexcore-space-8; }
+.mr-16 { margin-right: $apexcore-space-16; }
+
+.mb-0 { margin-bottom: 0; }
+.mb-4 { margin-bottom: $apexcore-space-4; }
+.mb-8 { margin-bottom: $apexcore-space-8; }
+.mb-16 { margin-bottom: $apexcore-space-16; }
+.mb-24 { margin-bottom: $apexcore-space-24; }
+.mb-32 { margin-bottom: $apexcore-space-32; }
+.mb-40 { margin-bottom: $apexcore-space-40; }
+.mb-48 { margin-bottom: $apexcore-space-48; }
+.mb-64 { margin-bottom: $apexcore-space-64; }
+
+.ml-8 { margin-left: $apexcore-space-8; }
+.ml-16 { margin-left: $apexcore-space-16; }
+.ml-auto { margin-left: auto; }
+
+.p-0 { padding: 0; }
+.p-4 { padding: $apexcore-space-4; }
+.p-8 { padding: $apexcore-space-8; }
+.p-16 { padding: $apexcore-space-16; }
+.p-24 { padding: $apexcore-space-24; }
+.p-32 { padding: $apexcore-space-32; }
+.p-40 { padding: $apexcore-space-40; }
+
+.pt-8 { padding-top: $apexcore-space-8; }
+.pt-16 { padding-top: $apexcore-space-16; }
+.pt-24 { padding-top: $apexcore-space-24; }
+.pt-32 { padding-top: $apexcore-space-32; }
+.pt-40 { padding-top: $apexcore-space-40; }
+.pt-48 { padding-top: $apexcore-space-48; }
+.pt-64 { padding-top: $apexcore-space-64; }
+
+.pr-8 { padding-right: $apexcore-space-8; }
+.pr-16 { padding-right: $apexcore-space-16; }
+
+.pb-8 { padding-bottom: $apexcore-space-8; }
+.pb-16 { padding-bottom: $apexcore-space-16; }
+.pb-24 { padding-bottom: $apexcore-space-24; }
+.pb-32 { padding-bottom: $apexcore-space-32; }
+.pb-40 { padding-bottom: $apexcore-space-40; }
+.pb-48 { padding-bottom: $apexcore-space-48; }
+.pb-64 { padding-bottom: $apexcore-space-64; }
+
+.pl-8 { padding-left: $apexcore-space-8; }
+.pl-16 { padding-left: $apexcore-space-16; }
+
+.gap-4 { gap: $apexcore-space-4; }
+.gap-8 { gap: $apexcore-space-8; }
+.gap-16 { gap: $apexcore-space-16; }
+.gap-24 { gap: $apexcore-space-24; }
+.gap-32 { gap: $apexcore-space-32; }
+
+.w-auto { width: auto; }
+.w-full { width: 100%; }
+
+.h-auto { height: auto; }
+.h-full { height: 100%; }
