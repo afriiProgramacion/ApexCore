@@ -1,0 +1,11 @@
+@use '../01-settings/variables' as *; 
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: $spacing-3 $spacing-4;
+    border-radius: $radius-md;
+    border: $border-width-thin solid transparent;
+}
