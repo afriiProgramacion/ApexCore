@@ -7,15 +7,15 @@ h4,
 h5,
 h6 {
     margin-top: 0;
-    margin-bottom: $apexcore-space-16;
-    font-weight: $apexcore-font-weight-semibold;
+    margin-bottom: $spacing-16;
+    font-weight: $font-weight-semibold;
     color: $apexcore-text-primary;
     line-height: 1.4;
 }
 
 p {
     margin-top: 0;
-    margin-bottom: $apexcore-space-16;
+    margin-bottom: $spacing-16;
     color: $apexcore-text-secondary;
     line-height: 1.6;
 }
@@ -23,13 +23,13 @@ p {
 ul,
 ol {
     margin-top: 0;
-    margin-bottom: $apexcore-space-16;
-    padding-left: $apexcore-space-24;
+    margin-bottom: $spacing-16;
+    padding-left: $spacing-16;
 }
 
 ul li,
 ol li {
-    margin-bottom: $apexcore-space-8;
+    margin-bottom: $spacing-8;
     color: $apexcore-text-secondary;
 }
 
@@ -40,10 +40,10 @@ a {
 }
 
 a:hover {
-    color: $apexcore-action-hover;
+    color: $apexcore-action-primary-hover;
     text-decoration: underline;
 }
 
 section {
-    margin-bottom: $apexcore-space-40;
+    margin-bottom: $spacing-10;
 }

@@ -1,46 +1,46 @@
-@use "../settings/variables" as *;
+@use '../settings/variables' as *;
 
 body {
-    font-family: $apexcore-font-sans;
+    font-family: $font-primary;
     color: $apexcore-text-primary;
     background-color: $apexcore-background-canvas;
-    font-size: $apexcore-font-size-base;
-    line-height: 1.5;
-    font-weight: $apexcore-font-weight-regular;
+    font-size: $font-size-md;
+    line-height: $line-height-normal;
+    font-weight: $font-weight-regular;
 }
 
 h1 {
     
-    font-size: $apexcore-font-size-2xl;
-    font-weight: $apexcore-font-weight-bold;
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
 }
 
 h2 {
     
-    font-size: $apexcore-font-size-xl;
-    font-weight: $apexcore-font-weight-semibold;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-semibold;
 }
 
 h3 {
     
-    font-size: $apexcore-font-size-lg;
-    font-weight: $apexcore-font-weight-medium;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-medium;
 }
 
 h4 {
     
-    font-size: $apexcore-font-size-base;
-    font-weight: $apexcore-font-weight-regular;
+    font-size: $font-size-md;
+    font-weight: $font-weight-regular;
 }
 
 h5 {
     
-    font-size: $apexcore-font-size-sm;
-    font-weight: $apexcore-font-weight-regular;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-regular;
 }
 
 h6 {
     
-    font-size: $apexcore-font-size-xs;
-    font-weight: $apexcore-font-weight-regular;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-regular;
 }
