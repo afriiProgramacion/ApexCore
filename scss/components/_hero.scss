@@ -1,0 +1,16 @@
+@use '../settings/variables' as *; 
+
+.featured {
+    width: 100%;
+img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21/9;
+    object-fit: cover;
+    border-radius: $radius-xl;
+    max-height: 300px;
+    max-width: 1000px;
+    margin: auto;
+}
+}
+

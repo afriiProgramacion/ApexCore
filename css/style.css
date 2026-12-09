@@ -194,6 +194,20 @@ h6 {
   color: #DDE0E6;
 }
 
+.featured {
+  width: 100%;
+}
+.featured img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 21/9;
+  object-fit: cover;
+  border-radius: 16px;
+  max-height: 300px;
+  max-width: 1000px;
+  margin: auto;
+}
+
 .text-center {
   text-align: center;
 }
