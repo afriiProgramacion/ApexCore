@@ -1,0 +1,19 @@
+@use "../settings/variables" as *;
+
+.sidebar {
+    background-color: $apexcore-background-sidebar;
+    color: $apexcore-text-inverse;
+    display: flex;
+    flex-direction: column;
+}
+.sidebar-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sidebar-logo {
+    width: 100%;
+    height: auto;
+    display: block;
+}
