@@ -1,0 +1,96 @@
+@use "../settings/variables" as *;
+
+.card {
+    border-radius: $radius-xl;
+    overflow: hidden;
+    box-shadow: $shadow-lg;
+    
+}
+
+.card-driver {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: $spacing-4;
+    gap: $spacing-2;
+    color: $apexcore-text-inverse;
+    width: 330px;
+    height: 403px;
+    font-size: $font-size-2xl;
+    text-align: center;
+    line-height: $line-height-tight;
+    font-weight: $font-weight-bold;
+
+    img {
+    display: block;
+    width: 160px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    margin: 0;
+    border-radius: $radius-full;
+    
+}
+
+    h3 {
+        margin: 0;
+        color: inherit;
+        font-size: $font-size-4xl;
+        font-weight: $font-weight-bold;
+        text-align: center;
+    }
+    p {
+        margin: 0;
+        color: inherit;
+        font-size: $font-size-lg;
+        font-weight: $font-weight-regular;
+    }
+    span {
+        margin: 0;
+        color: inherit;
+        font-size: $font-size-3xl;
+        font-weight: $font-weight-bold;
+    }
+}
+
+.card-mercedes {
+    background: linear-gradient(45deg, $team-mercedes, $neutral-950 75%);
+}
+.card-redbull {
+    background: linear-gradient(45deg, $team-red-bull, $neutral-950 75%);
+}
+.card-ferrari {
+    background: linear-gradient(45deg, $team-ferrari, $neutral-950 75%);
+}
+.card-mclaren {
+    background: linear-gradient(45deg, $team-mclaren, $neutral-950 75%);
+}
+.card-aston-martin {
+    background: linear-gradient(45deg, $team-aston-martin, $neutral-950 75%);
+}
+.card-williams {
+    background: linear-gradient(45deg, $team-williams, $neutral-950 75%);
+}
+.card-alpine {
+    background: linear-gradient(45deg, $team-alpine, $neutral-950 75%);
+}
+.card-haas {
+    background: linear-gradient(45deg, $team-haas, $neutral-950 75%);
+}
+.card-racing-bulls {
+    background: linear-gradient(45deg, $team-racing-bulls, $neutral-950 75%);
+}
+.card-audi {
+    background: linear-gradient(45deg, $team-audi, $neutral-950 75%);
+}
+.card-cadillac {
+    background: linear-gradient(45deg, $team-cadillac, $neutral-950 75%);
+}
+
+.drivers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: $spacing-4;
+    max-width: 1050px;
+    margin-inline: auto;
+}

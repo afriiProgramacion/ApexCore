@@ -1,0 +1,32 @@
+@use '../settings/variables' as *; 
+
+.sidebar nav {
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    a {
+        display: block;
+        color: $apexcore-text-inverse;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-size: $font-size-xl;
+        padding: $spacing-4;
+        text-align: center;
+     &:hover {
+        background-color: $neutral-700;
+        color: $apexcore-text-inverse;
+        text-decoration: none;
+    }
+    &.active {
+        background-color: $color-apex-red;
+        color: $apexcore-text-inverse;
+        text-decoration: none;
+    }    
+}
+    li {
+        margin: 0;
+    }
+   
+}
