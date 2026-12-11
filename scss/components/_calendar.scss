@@ -1,0 +1,12 @@
+@use "../settings/variables" as *;
+
+.race-calendar {
+    background-color: $apexcore-background-sidebar;
+    color: $apexcore-text-inverse;
+    border-radius: $radius-xl;
+    padding: $spacing-4;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-4;
+}

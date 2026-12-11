@@ -351,6 +351,17 @@ h6 {
   margin: auto;
 }
 
+.race-calendar {
+  background-color: #1E222A;
+  color: #FFFFFF;
+  border-radius: 16px;
+  padding: 16px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
 .text-center {
   text-align: center;
 }
