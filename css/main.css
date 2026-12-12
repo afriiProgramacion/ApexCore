@@ -1,13 +1,4 @@
 @charset "UTF-8";
-/* ==========================================================================
-   ApexCore - Design Tokens (01-settings/_variables.scss)
-   ========================================================================== */
-/* 1. Primitivos - Colores */
-/* 2. Primitivos - Dominio F1 (Escuderías y Neumáticos) */
-/* 3. Primitivos - Espaciado y Radios */
-/* 4. Tipografía base (ajusta la familia a la de tu Figma) */
-/* 5. Semánticos - Modo Claro */
-/* 6. Semánticos - Modo Oscuro */
 * {
   margin: 0;
   padding: 0;
