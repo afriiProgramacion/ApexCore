@@ -1,0 +1,48 @@
+@use "../settings/variables" as *;
+
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $spacing-3;
+    width: 100%;
+}
+
+.search-form {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+.search-input {
+    width: 100%;
+    padding: $spacing-3 $spacing-4;
+    background-color: $apexcore-background-surface;
+    color: $apexcore-text-primary;
+    border: $border-width-thin solid $apexcore-border-default;
+    border-radius: $radius-full;
+    font-family: $font-primary;
+    font-size: $font-size-sm;
+
+    &::placeholder {
+        color: $apexcore-text-secondary;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $color-apex-red;
+        outline-offset: 2px;
+    }
+}
+
+.profile-link {
+    display: block;
+    flex-shrink: 0;
+}
+
+.profile-avatar {
+    display: block;
+    width: 48px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: $radius-full;
+}

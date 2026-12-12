@@ -113,6 +113,51 @@ h6 {
   font-weight: 400;
 }
 
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+
+.search-form {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 16px;
+  background-color: #FFFFFF;
+  color: #1E222A;
+  border: 1px solid #DDE0E6;
+  border-radius: 999px;
+  font-family: "Titillium Web", sans-serif;
+  font-size: 14px;
+}
+.search-input::placeholder {
+  color: #626B78;
+}
+.search-input:focus-visible {
+  outline: 2px solid #E10600;
+  outline-offset: 2px;
+}
+
+.profile-link {
+  display: block;
+  flex-shrink: 0;
+}
+
+.profile-avatar {
+  display: block;
+  width: 48px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 999px;
+}
+
 .sidebar {
   background-color: #1E222A;
   color: #FFFFFF;
@@ -136,7 +181,7 @@ h6 {
   width: 100%;
   height: auto;
   display: block;
-  max-width: 180px;
+  max-width: 350px;
 }
 
 .sidebar-footer {
@@ -158,9 +203,10 @@ h6 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-top: 64px;
+  padding-top: 32px;
   padding-right: 16px;
   padding-left: 16px;
+  gap: 16px;
 }
 
 .btn {
@@ -318,6 +364,109 @@ h6 {
   margin-inline: auto;
 }
 
+.world-champion {
+  background-color: transparent;
+  color: #FFFFFF;
+  border-radius: 0;
+  padding: 8px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding-top: 8px;
+  margin-bottom: 0;
+}
+.world-champion .champion-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+.world-champion .champion-content .champion-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  text-align: left;
+  flex: 1;
+  min-width: 0;
+}
+.world-champion .champion-content .champion-image {
+  width: 48px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+.world-champion .champion-name {
+  font-size: 14px;
+  color: #FFFFFF;
+  margin: 0;
+  font-weight: 700;
+}
+.world-champion .champion-description {
+  font-size: 12px;
+  color: #DDE0E6;
+  margin: 0;
+  font-weight: 400;
+}
+.world-champion h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #FFFFFF;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.next-gp {
+  display: flex;
+  align-items: center;
+  background-color: #1E222A;
+  border-radius: 16px;
+  padding: 12px;
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+.next-gp .next-gp-image {
+  width: 35%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.next-gp .next-gp-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+  gap: 8px;
+  text-align: center;
+}
+.next-gp .next-gp-info h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0;
+}
+.next-gp .next-gp-info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin: 0;
+}
+.next-gp .next-gp-info p {
+  font-size: 14px;
+  color: #DDE0E6;
+  margin: 0;
+}
+
 .sidebar nav ul {
   list-style: none;
   padding: 0;
@@ -348,6 +497,7 @@ h6 {
 
 .featured {
   width: 100%;
+  padding-top: 32px;
 }
 .featured img {
   display: block;

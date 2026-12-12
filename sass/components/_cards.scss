@@ -94,3 +94,121 @@
     max-width: 1050px;
     margin-inline: auto;
 }
+
+.world-champion {
+    background-color: transparent;
+    color: $apexcore-text-inverse;
+    border-radius: 0;
+    padding: $spacing-2;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-2;
+    margin-top: $spacing-2;
+    padding-top: $spacing-2;
+    margin-bottom: 0;
+
+    .champion-content {
+        display: flex;
+        align-items: flex-start;
+        gap: $spacing-2;
+        width: 100%;
+
+        .champion-info {
+        display: flex;
+        flex-direction: column;
+        gap: $spacing-1;
+        margin: 0;
+        text-align: left;
+        flex: 1;
+        min-width: 0;
+    }
+
+
+    .champion-image {
+        width: 48px;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        border-radius: $radius-full;
+        flex-shrink: 0;
+    }
+    }
+
+    
+
+    .champion-name {
+        font-size: $font-size-sm;
+        color: $neutral-0;
+        margin: 0;
+        font-weight: $font-weight-bold;
+    }
+
+    .champion-description {
+        font-size: $font-size-xs;
+        color: $neutral-200;
+        margin: 0;
+        font-weight: $font-weight-regular;
+    }
+
+    h2 {
+        margin: 0;
+        font-size: $font-size-lg;
+        font-weight: $font-weight-bold;
+        color: $neutral-0;
+        text-align: center;
+        text-transform: uppercase;
+    }
+
+    
+}
+.next-gp {
+    display: flex;
+    align-items: center;
+    background-color: $apexcore-background-sidebar;
+    border-radius: $radius-xl;
+    padding: $spacing-3;
+    gap: $spacing-4;
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+    color: $apexcore-text-inverse;
+    overflow: hidden;
+
+
+    .next-gp-image {
+        width: 35%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        border-radius: $radius-lg;
+        flex-shrink: 0;
+    }
+    .next-gp-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    gap: $spacing-2;
+    text-align: center;
+
+    h2 {
+        font-size: $font-size-xl;
+        font-weight: $font-weight-bold;
+        color: $apexcore-text-inverse;
+        margin: 0;
+    }
+
+    h3 {
+        font-size: $font-size-lg;
+        font-weight: $font-weight-semibold;
+        color: $apexcore-text-inverse;
+        margin: 0;
+    }
+
+    p {
+        font-size: $font-size-sm;
+        color: $neutral-200;
+        margin: 0;
+    }
+}
+}

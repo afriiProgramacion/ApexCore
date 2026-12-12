@@ -10,7 +10,8 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-top: $spacing-16;
+    padding-top: $spacing-8;
     padding-right: $spacing-4;
     padding-left: $spacing-4;
+    gap: $spacing-4;
 }
