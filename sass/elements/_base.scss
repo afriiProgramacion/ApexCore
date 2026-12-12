@@ -1,0 +1,182 @@
+@layer elements {
+  // ======================================================
+  // APEXCORE — BASE ELEMENTS
+  // ======================================================
+
+  body {
+    font-family: var(--font-primary);
+    color: var(--text-primary);
+    background-color: var(--bg-canvas);
+    font-size: var(--font-size-md);
+    line-height: var(--line-height-normal);
+    font-weight: var(--font-weight-regular);
+  }
+
+  h1 {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+  }
+
+  h2 {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  h3 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-medium);
+  }
+
+  h4 {
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-regular);
+  }
+
+  h5 {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-regular);
+  }
+
+  h6 {
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-regular);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
+    margin-bottom: var(--spacing-4);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+    color: var(--text-primary);
+  }
+
+  p {
+    margin-top: 0;
+    margin-bottom: var(--spacing-4);
+    color: var(--text-secondary);
+    line-height: var(--line-height-relaxed);
+  }
+
+  ul, ol {
+    margin-top: 0;
+    margin-bottom: var(--spacing-4);
+    padding-left: var(--spacing-4);
+  }
+
+  ul li, ol li {
+    margin-bottom: var(--spacing-2);
+    color: var(--text-secondary);
+  }
+
+  a {
+    color: var(--action-primary);
+    text-decoration: none;
+
+
+    &:hover {
+      color: var(--action-primary-hover);
+      text-decoration: underline;
+    }
+  }
+
+  p a:not(.btn) {
+    text-decoration: underline;
+  }
+
+  section {
+    margin-bottom: var(--spacing-6);
+  }
+
+  blockquote {
+    margin: var(--spacing-4) 0;
+    padding: var(--spacing-4) var(--spacing-6);
+    border-left: var(--border-width-medium) solid var(--color-apex-red);
+    background-color: var(--red-50);
+    color: var(--text-primary);
+    font-style: italic;
+
+    @media (prefers-color-scheme: dark) {
+      background-color: var(--red-900);
+    }
+  }
+
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    padding: 0.125em 0.375em;
+    background-color: var(--neutral-100);
+    border-radius: var(--radius-sm);
+
+    @media (prefers-color-scheme: dark) {
+      background-color: var(--neutral-800);
+    }
+  }
+
+  pre {
+    margin: var(--spacing-4) 0;
+    padding: var(--spacing-4);
+    background-color: var(--neutral-900);
+    color: var(--neutral-100);
+    border-radius: var(--radius-md);
+    overflow-x: auto;
+
+    code {
+      padding: 0;
+      background: none;
+      color: inherit;
+    }
+  }
+
+  mark {
+    background-color: var(--amber-50);
+    color: var(--amber-600);
+    padding: 0.125em 0.25em;
+    border-radius: var(--radius-sm);
+  }
+
+  small {
+    font-size: var(--font-size-sm);
+    color: var(--text-tertiary);
+  }
+
+  strong {
+    font-weight: var(--font-weight-bold);
+    color: var(--text-primary);
+  }
+
+  em {
+    font-style: italic;
+  }
+
+  sub, sup {
+    font-size: 0.75em;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+
+  sub {
+    bottom: -0.25em;
+  }
+
+  sup {
+    top: -0.5em;
+  }
+  input, select, textarea, progress, button {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  body {
+    overflow-wrap: anywhere;
+  }
+
+  fieldset {
+    min-inline-size: 0;
+    border: 0;
+  }
+
+  a:focus-visible, button:focus-visible, input:focus-visible {
+    outline-color: var(--text-primary);
+  }
+}

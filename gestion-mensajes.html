@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <title>ApexCore | Gestión de mensajes</title>
+</head>
+<body class="dashboard-layout">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <aside class="sidebar">
+        <header class="sidebar__header">
+            <img src="assets/brand/img2.png" alt="" class="sidebar__logo">
+            <h1>ApexCore</h1>
+        </header>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pilotos.html">Pilotos</a></li>
+                <li><a href="escuderias.html">Escuderías</a></li>
+                <li><a href="academia.html">Academia</a></li>
+            </ul>
+        </nav>
+
+        <footer class="sidebar__footer">
+            <fieldset class="theme-picker">
+                <legend>Tema de esta página</legend>
+                <label><input type="radio" name="theme" id="theme-light"> Claro</label>
+                <label><input type="radio" name="theme" id="theme-dark"> Oscuro</label>
+                <label><input type="radio" name="theme" id="theme-system" checked> Sistema</label>
+            </fieldset>
+            <a href="configuracion.html">Configuración</a>
+        </footer>
+    </aside>
+
+    <main id="contenido">
+        <header class="dashboard-header">
+            <form class="search-form" role="search">
+                <input type="search" class="search-input"
+                placeholder="Buscar..."
+                aria-label="Buscar en ApexCore">
+            </form>
+
+            <a href="configuracion.html#perfil" class="profile-link">
+                <img src="assets/drivers/sainz.jpeg"
+                alt="Mi perfil"
+                class="profile-avatar">
+            </a>
+        </header>
+        <header class="admin-header">
+            <h2>Gestión de mensajes</h2>
+            <div class="admin-header__actions">
+                <select class="form-select" aria-label="Filtrar por estado">
+                    <option value="todos">Todos</option>
+                    <option value="nuevos">Nuevos</option>
+                    <option value="leidos">Leídos</option>
+                    <option value="respondidos">Respondidos</option>
+                    <option value="archivados">Archivados</option>
+                </select>
+                <input type="search" class="search-input search-input--sm" placeholder="Buscar mensaje..." aria-label="Buscar mensaje">
+            </div>
+        </header>
+
+        <div class="admin-table__wrapper" tabindex="0" role="region" aria-label="Listado de mensajes">
+            <table class="admin-table">
+                <caption class="visually-hidden">Gestión de mensajes</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Asunto</th>
+                        <th scope="col">Remitente</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Fecha</th>
+                        <th scope="col">Estado</th>
+                        <th scope="col">Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="message-row message-row--unread">
+                        <th scope="row">
+                            <strong>Problema con mi cuenta</strong>
+                            <p class="message-row__preview">No puedo acceder a mi cuenta desde ayer...</p>
+                        </th>
+                        <td>Carlos Sainz</td>
+                        <td>carlos@williams.com</td>
+                        <td>Hace 2 horas</td>
+                        <td><span class="badge badge--new">Nuevo</span></td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Ver Problema con mi cuenta">Ver</button>
+                                <button type="button" class="btn btn--primary btn--sm" aria-label="Responder Problema con mi cuenta">Responder</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="message-row">
+                        <th scope="row">
+                            <strong>Sugerencia: añadir más circuitos</strong>
+                            <p class="message-row__preview">Sería genial tener el circuito de Las Vegas...</p>
+                        </th>
+                        <td>Lewis Hamilton</td>
+                        <td>lewis@ferrari.com</td>
+                        <td>Hace 1 día</td>
+                        <td><span class="badge badge--read">Leído</span></td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Ver Sugerencia: añadir más circuitos">Ver</button>
+                                <button type="button" class="btn btn--primary btn--sm" aria-label="Responder Sugerencia: añadir más circuitos">Responder</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="message-row">
+                        <th scope="row">
+                            <strong>Error en la academia</strong>
+                            <p class="message-row__preview">El ejercicio de neumáticos no carga correctamente...</p>
+                        </th>
+                        <td>Lando Norris</td>
+                        <td>lando@mclaren.com</td>
+                        <td>Hace 3 días</td>
+                        <td><span class="badge badge--replied">Respondido</span></td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Ver Error en la academia">Ver</button>
+                                <button type="button" class="btn btn--primary btn--sm" aria-label="Responder Error en la academia">Responder</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="message-row">
+                        <th scope="row">
+                            <strong>Colaboración publicitaria</strong>
+                            <p class="message-row__preview">Me gustaría proponer una colaboración...</p>
+                        </th>
+                        <td>Fernando Alonso</td>
+                        <td>fernando@astonmartin.com</td>
+                        <td>Hace 1 semana</td>
+                        <td><span class="badge badge--archived">Archivado</span></td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Ver Colaboración publicitaria">Ver</button>
+                                <button type="button" class="btn btn--primary btn--sm" aria-label="Responder Colaboración publicitaria">Responder</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="message-row message-row--unread">
+                        <th scope="row">
+                            <strong>Feedback sobre la app</strong>
+                            <p class="message-row__preview">La app va genial, pero echamos de menos...</p>
+                        </th>
+                        <td>George Russell</td>
+                        <td>george@mercedes.com</td>
+                        <td>Hace 4 horas</td>
+                        <td><span class="badge badge--new">Nuevo</span></td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Ver Feedback sobre la app">Ver</button>
+                                <button type="button" class="btn btn--primary btn--sm" aria-label="Responder Feedback sobre la app">Responder</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <nav class="pagination" aria-label="Paginación de mensajes">
+            <ul>
+                <li><button type="button" aria-label="Página anterior" disabled>« Anterior</button></li>
+                <li><button type="button" aria-current="page">1</button></li>
+                <li><button type="button" aria-label="Página 2">2</button></li>
+                <li><button type="button" aria-label="Página 3">3</button></li>
+                <li><button type="button" aria-label="Página siguiente">Siguiente »</button></li>
+            </ul>
+        </nav>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+@use "../tools/mixins" as *;
+
+@layer components {
+  .catalog-header h2 {
+    font-size: clamp(var(--font-size-2xl), 3vw, var(--font-size-3xl));
+  }
+
+  .catalog-section__header {
+    margin-bottom: var(--spacing-4);
+  }
+
+  .component-card__name {
+    margin-bottom: var(--spacing-2);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  .catalog-section {
+    margin-block: var(--spacing-8);
+  }
+
+  .catalog-section__sample {
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+  }
+
+  .component-card {
+    min-width: 0;
+
+    &__preview {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--spacing-3);
+      padding: var(--spacing-4);
+      background-color: var(--bg-card);
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  .theme-toggle {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-4);
+    accent-color: var(--color-apex-red);
+  }
+
+  .catalog-section summary {
+    cursor: pointer;
+    margin-block: var(--spacing-4);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  .component-grid .next-gp {
+    flex-direction: column;
+
+    .next-gp__image {
+      width: 100%;
+    }
+  }
+}

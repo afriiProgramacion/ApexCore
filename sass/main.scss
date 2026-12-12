@@ -1,33 +1,38 @@
-// SETTINGS
+// ======================================================
+// APEXCORE — MAIN ENTRY POINT (ITCSS Architecture)
+// ======================================================
 
-@use 'settings/variables';
-@use 'settings/mixins';
+// 1. SETTINGS — Variables, tokens, configuration
+@use 'settings/tokens';
 
-// BASE
+// 2. TOOLS — Mixins, functions
+@use 'tools/mixins';
 
-@use 'base/reset';
-@use 'base/typography';
-@use 'base/base';
+// 3. GENERIC — Reset, normalize
+@use 'generic/reset';
 
-// LAYOUT
+// 4. ELEMENTS — Base HTML element styles
+@use 'elements/base';
 
-@use 'layout/header';
-@use 'layout/sidebar';
-@use 'layout/footer';
-@use 'layout/container';
+// 5. OBJECTS — Layout structures, grids, containers
+@use 'objects/layout';
+@use 'objects/grid';
 
-// COMPONENTS
-
+// 6. COMPONENTS — UI components
 @use 'components/buttons';
 @use 'components/cards';
+@use 'components/champion';
 @use 'components/navigation';
+@use 'components/theme-picker';
 @use 'components/forms';
 @use 'components/hero';
 @use 'components/calendar';
-@use "components/academy";
+@use 'components/academy';
+@use 'components/teams';
+@use 'components/settings';
+@use 'components/admin';
+@use 'components/catalog';
 
-
-// UTILITIES
-
+// 7. UTILITIES — Helper classes
 @use 'utilities/helpers';
 @use 'utilities/spacing';

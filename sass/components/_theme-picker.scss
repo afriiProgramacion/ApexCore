@@ -1,0 +1,35 @@
+@layer components {
+  .theme-picker {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: var(--spacing-2);
+    font-size: var(--font-size-sm);
+    color-scheme: dark;
+
+    legend {
+      margin-inline: auto;
+      color: var(--neutral-300);
+    }
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-1);
+      padding: var(--spacing-2) var(--spacing-1);
+      cursor: pointer;
+    }
+
+    input {
+      accent-color: var(--color-apex-red);
+
+      &:focus-visible {
+        outline-color: var(--neutral-0);
+      }
+    }
+
+    label:has(:checked) {
+      font-weight: var(--font-weight-bold);
+    }
+  }
+}

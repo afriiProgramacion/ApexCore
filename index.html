@@ -1,60 +1,71 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
     <title>ApexCore | Lo mejor para los fans de F1</title>
 </head>
 <body class="dashboard-layout">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <aside class="sidebar">
-        <header class="sidebar-header">
-            <img src="assets/brand/img2.png" alt="ApexCore - Lo mejor para los fans" class="sidebar-logo">
+        <header class="sidebar__header">
+            <img src="assets/brand/img2.png" alt="" class="sidebar__logo">
             <h1>ApexCore</h1>
         </header>
 
         <nav aria-label="Navegación principal">
             <ul>
-                <li><a href="index.html" class="active" aria-current="page">Inicio</a></li>
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
                 <li><a href="pilotos.html">Pilotos</a></li>
+                <li><a href="escuderias.html">Escuderías</a></li>
                 <li><a href="academia.html">Academia</a></li>
             </ul>
         </nav>
-        <footer class="sidebar-footer">
+        <footer class="sidebar__footer">
+            <fieldset class="theme-picker">
+                <legend>Tema de esta página</legend>
+                <label><input type="radio" name="theme" id="theme-light"> Claro</label>
+                <label><input type="radio" name="theme" id="theme-dark"> Oscuro</label>
+                <label><input type="radio" name="theme" id="theme-system" checked> Sistema</label>
+            </fieldset>
             <a href="configuracion.html">Configuración</a>
         </footer>
     </aside>
 
-    <main class="dashboard-main">
-        <section class="featured">
+    <main id="contenido" class="dashboard-main">
+        <div class="featured">
             <img src="assets/cars/monoplaza.jpeg" alt="Monoplaza de Mercedes de Fórmula 1">
-        </section>
+        </div>
 
         <section class="drivers-grid">
-            <article class="card card-driver card-mercedes">
-                <img src="assets/drivers/antonelli.png" alt="Kimi Antonelli">
-                <h3>Kimi Antonelli</h3>
-                <p>Mercedes</p>
-                <span>442 PTS</span>
+            <h2 class="visually-hidden">Pilotos destacados</h2>
+            <article class="card-driver card-driver--mercedes">
+                <img class="card-driver__photo" src="assets/drivers/antonelli.png" alt="">
+                <h3 class="card-driver__name">Kimi Antonelli</h3>
+                <p class="card-driver__team">Mercedes</p>
+                <span class="card-driver__points">442 PTS</span>
             </article>
-            <article class="card card-driver card-redbull">
-                <img src="assets/drivers/verstappen.png" alt="Max Verstappen">
-                <h3>Max Verstappen</h3>
-                <p>Red Bull</p>
-                <span>341 PTS</span>
+            <article class="card-driver card-driver--red-bull">
+                <img class="card-driver__photo" src="assets/drivers/verstappen.png" alt="">
+                <h3 class="card-driver__name">Max Verstappen</h3>
+                <p class="card-driver__team">Red Bull</p>
+                <span class="card-driver__points">341 PTS</span>
             </article>
-            <article class="card card-driver card-mercedes">
-                <img src="assets/drivers/rusell.png" alt="George Russell">
-                <h3>George Russell</h3>
-                <p>Mercedes</p>
-                <span>294 PTS</span>
+            <article class="card-driver card-driver--mercedes">
+                <img class="card-driver__photo" src="assets/drivers/rusell.png" alt="">
+                <h3 class="card-driver__name">George Russell</h3>
+                <p class="card-driver__team">Mercedes</p>
+                <span class="card-driver__points">294 PTS</span>
             </article>
         </section>
 
         <section class="next-gp" aria-label="Información destacada">
-            <img class="next-gp-image" src="assets/circuits/circuitoB.jpg" alt="Circuito de Bahrein">
-            <article class="next-gp-info">
-                <h2>SIGUIENTE GP</h2>
-                <h3>Gran Premio de Bahrein (provisional)</h3>
+            <img class="next-gp__image" src="assets/circuits/circuitoB.jpg" alt="Circuito de Bahrein">
+            <article class="next-gp__info">
+                <h2 class="next-gp__title">SIGUIENTE GP</h2>
+                <h3 class="next-gp__name">Gran Premio de Bahrein (provisional)</h3>
                 <p>Disputado en el Circuito Internacional de Sakhir, el GP de Baréin destaca por sus carreras nocturnas, largas rectas y exigentes frenadas en pleno desierto.</p>
             </article>
         </section>
@@ -64,35 +75,35 @@
         <header class="dashboard-header">
             <form class="search-form" role="search">
                 <input type="search" class="search-input"
-                       placeholder="Buscar..."
-                       aria-label="Buscar en ApexCore">
+                placeholder="Buscar..."
+                aria-label="Buscar en ApexCore">
             </form>
 
-            <a href="perfil.html" class="profile-link">
+            <a href="configuracion.html#perfil" class="profile-link">
                 <img src="assets/drivers/sainz.jpeg"
-                     alt="Mi perfil"
-                     class="profile-avatar">
+                alt="Mi perfil"
+                class="profile-avatar">
             </a>
         </header>
 
         <section class="race-calendar">
-            <h2>Calendario 2027</h2>
-            <p class="race-subtitle">Lista de Grandes Premios</p>
-            <ol class="race-list">
-                <li class="race-item"><img class="race-flag" src="assets/flags/barein.webp" alt="Bandera de Bahrein">GP de Baréin</li>
-                <li class="race-item"><img class="race-flag" src="assets/flags/arabia-saudi.webp" alt="Bandera de Arabia Saudita">GP de Arabia Saudita</li>
-                <li class="race-item"><img class="race-flag" src="assets/flags/Australia.webp" alt="Bandera de Australia">GP de Australia</li>
-                <li class="race-item"><img class="race-flag" src="assets/flags/Japan.webp" alt="Bandera de Japón">GP de Japón</li>
-                <li class="race-item"><img class="race-flag" src="assets/flags/China.svg" alt="Bandera de China">GP de China</li>
+            <h2 class="race-calendar__title">Calendario 2027</h2>
+            <p class="race-calendar__subtitle">Lista de Grandes Premios</p>
+            <ol class="race-calendar__list">
+                <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/barein.webp" alt="Bandera de Bahrein">GP de Baréin</li>
+                <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/arabia-saudi.webp" alt="Bandera de Arabia Saudita">GP de Arabia Saudita</li>
+                <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/Australia.webp" alt="Bandera de Australia">GP de Australia</li>
+                <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/Japan.webp" alt="Bandera de Japón">GP de Japón</li>
+                <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/China.svg" alt="Bandera de China">GP de China</li>
             </ol>
 
             <div class="world-champion">
-                <h2>Campeón del mundo</h2>
-                <article class="champion-content">
-                    <img class="champion-image" src="assets/drivers/champion.jpeg" alt="Andrea Kimi Antonelli">
-                    <div class="champion-info">
-                        <h3 class="champion-name">Andrea Kimi Antonelli</h3>
-                        <p class="champion-description">Piloto italiano de la escudería Mercedes-AMG Petronas</p>
+                <h2 class="world-champion__title">Campeón del mundo</h2>
+                <article class="world-champion__content">
+                    <img class="world-champion__image" src="assets/drivers/champion.jpeg" alt="Andrea Kimi Antonelli">
+                    <div class="world-champion__info">
+                        <h3 class="world-champion__name">Andrea Kimi Antonelli</h3>
+                        <p class="world-champion__description">Piloto italiano de la escudería Mercedes-AMG Petronas</p>
                     </div>
                 </article>
             </div>

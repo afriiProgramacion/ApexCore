@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <title>ApexCore | Configuración</title>
+</head>
+<body class="dashboard-layout">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <aside class="sidebar">
+        <header class="sidebar__header">
+            <img src="assets/brand/img2.png" alt="" class="sidebar__logo">
+            <h1>ApexCore</h1>
+        </header>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pilotos.html">Pilotos</a></li>
+                <li><a href="escuderias.html">Escuderías</a></li>
+                <li><a href="academia.html">Academia</a></li>
+            </ul>
+        </nav>
+
+        <footer class="sidebar__footer">
+            <a href="configuracion.html" aria-current="page">Configuración</a>
+        </footer>
+    </aside>
+
+    <main id="contenido">
+        <header class="dashboard-header">
+            <form class="search-form" role="search">
+                <input type="search" class="search-input"
+                placeholder="Buscar..."
+                aria-label="Buscar en ApexCore">
+            </form>
+
+            <a href="configuracion.html#perfil" class="profile-link">
+                <img src="assets/drivers/sainz.jpeg"
+                alt="Mi perfil"
+                class="profile-avatar">
+            </a>
+        </header>
+        <header class="settings-header">
+            <h2>Configuración</h2>
+            <p>Gestiona tu perfil, preferencias y cuenta · <a href="contacto.html">Contacto</a></p>
+        </header>
+
+        <nav class="settings-nav" aria-label="Secciones de configuración">
+            <ul>
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a href="#carrera">Carrera</a></li>
+                <li><a href="#apariencia">Apariencia</a></li>
+                <li><a href="#notificaciones">Notificaciones</a></li>
+                <li><a href="#cuenta">Cuenta</a></li>
+                <li><a href="#administracion">Administración</a></li>
+            </ul>
+        </nav>
+
+        <section id="perfil" class="settings-panel" aria-labelledby="perfil-title">
+            <header>
+                <h3 id="perfil-title">Información del perfil</h3>
+            </header>
+
+            <form class="form form--settings" method="dialog">
+                <div class="form-field">
+                    <label for="avatar-input">Avatar</label>
+                    <div class="avatar-upload">
+                        <img src="assets/drivers/sainz.jpeg" alt="Avatar actual" class="avatar-upload__preview" id="avatar-preview">
+                        <label for="avatar-input" class="btn btn--secondary">Cambiar avatar</label>
+                        <input type="file" id="avatar-input" name="avatar" accept="image/*" class="avatar-upload__input">
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" pattern=".*\S.*" required name="nombre" value="Carlos Sainz" autocomplete="name" aria-describedby="nombre-error">
+                    <span class="form-field__error" id="nombre-error">Escribe tu nombre.</span>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" required name="email" value="carlos@williams.com" autocomplete="email" aria-describedby="email-error">
+                    <span class="form-field__error" id="email-error">Escribe un correo válido, por ejemplo, nombre@ejemplo.com.</span>
+                </div>
+
+                <div class="form-field">
+                    <label for="bio">Biografía</label>
+                    <textarea id="bio" name="bio" rows="4" placeholder="Cuéntanos algo sobre ti...">Piloto de Fórmula 1, actualmente en Williams Racing.</textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn--primary">Guardar cambios</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="carrera" class="settings-panel">
+            <h3>Preferencias de carrera</h3>
+            <div class="form-field">
+                <label for="equipo">Escudería favorita</label>
+                <select id="equipo" class="form-select">
+                    <option value="">Selecciona una escudería</option>
+                    <option>Red Bull Racing</option>
+                    <option>Mercedes</option>
+                    <option>Ferrari</option>
+                    <option>McLaren</option>
+                    <option>Aston Martin</option>
+                    <option>Alpine</option>
+                    <option>Williams</option>
+                    <option>Haas</option>
+                    <option>Racing Bulls</option>
+                    <option>Audi</option>
+                    <option>Cadillac</option>
+                </select>
+            </div>
+        </section>
+
+        <section id="apariencia" class="settings-panel" aria-labelledby="apariencia-title">
+            <header>
+                <h3 id="apariencia-title">Apariencia</h3>
+            </header>
+
+            <form class="form form--settings" method="dialog">
+                <fieldset class="form-field">
+                    <legend>Tema</legend>
+                    <div class="radio-group">
+                        <label class="radio">
+                            <input type="radio" name="theme" value="light" id="theme-light">
+                            <span class="radio__box" aria-hidden="true"></span>
+                            <span>Claro</span>
+                        </label>
+                        <label class="radio">
+                            <input type="radio" name="theme" value="dark" id="theme-dark">
+                            <span class="radio__box" aria-hidden="true"></span>
+                            <span>Oscuro</span>
+                        </label>
+                        <label class="radio">
+                            <input type="radio" name="theme" value="system" id="theme-system" checked>
+                            <span class="radio__box" aria-hidden="true"></span>
+                            <span>Sistema</span>
+                        </label>
+                    </div>
+                    <p class="form-field__hint">El cambio se aplica al instante solo a esta página. Al abrir otra, se usa el tema del sistema.</p>
+                </fieldset>
+
+                <fieldset class="form-field">
+                    <legend>Tamaño de fuente</legend>
+                    <div class="radio-group">
+                        <label class="radio">
+                            <input type="radio" name="font-size" value="small" id="font-small">
+                            <span class="radio__box" aria-hidden="true"></span>
+                            <span>Pequeño</span>
+                        </label>
+                        <label class="radio">
+                            <input type="radio" name="font-size" value="medium" id="font-medium" checked>
+                            <span class="radio__box" aria-hidden="true"></span>
+                            <span>Mediano</span>
+                        </label>
+                        <label class="radio">
+                            <input type="radio" name="font-size" value="large" id="font-large">
+                            <span class="radio__box" aria-hidden="true"></span>
+                            <span>Grande</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-field">
+                    <legend>Animaciones</legend>
+                    <div class="switch">
+                        <input type="checkbox" id="animations" name="animations" checked>
+                        <label for="animations" class="switch__label">
+                            <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                            <span>Reducir animaciones (prefers-reduced-motion)</span>
+                        </label>
+                    </div>
+                    <p class="form-field__hint">Cuando está activado, respeta la preferencia del sistema de reducir movimiento</p>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn--primary">Guardar preferencias</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="notificaciones" class="settings-panel" aria-labelledby="notificaciones-title">
+            <header>
+                <h3 id="notificaciones-title">Preferencias de notificaciones</h3>
+            </header>
+
+            <form class="form form--settings" method="dialog">
+                <fieldset class="form-field">
+                    <legend>Canales</legend>
+                    <div class="switch-group">
+                        <div class="switch">
+                            <input type="checkbox" id="notif-email" name="notif-email" checked>
+                            <label for="notif-email" class="switch__label">
+                                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                <span>Correo electrónico</span>
+                            </label>
+                        </div>
+                        <div class="switch">
+                            <input type="checkbox" id="notif-push" name="notif-push" checked>
+                            <label for="notif-push" class="switch__label">
+                                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                <span>Notificaciones push</span>
+                            </label>
+                        </div>
+                        <div class="switch">
+                            <input type="checkbox" id="notif-inapp" name="notif-inapp" checked>
+                            <label for="notif-inapp" class="switch__label">
+                                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                <span>En la aplicación</span>
+                            </label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-field">
+                    <legend>Tipos de notificaciones</legend>
+                    <div class="switch-group">
+                        <div class="switch">
+                            <input type="checkbox" id="notif-race" name="notif-race" checked>
+                            <label for="notif-race" class="switch__label">
+                                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                <span>Alertas de Gran Premio</span>
+                            </label>
+                        </div>
+                        <div class="switch">
+                            <input type="checkbox" id="notif-results" name="notif-results" checked>
+                            <label for="notif-results" class="switch__label">
+                                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                <span>Resultados y puntos</span>
+                            </label>
+                        </div>
+                        <div class="switch">
+                            <input type="checkbox" id="notif-news" name="notif-news">
+                            <label for="notif-news" class="switch__label">
+                                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                <span>Noticias y artículos</span>
+                            </label>
+                        </div>
+                        <div class="switch">
+                            <input type="checkbox" id="notif-academy" name="notif-academy" checked>
+                            <label for="notif-academy" class="switch__label">
+                                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                <span>Progreso en Academia</span>
+                            </label>
+                        </div>
+                        <div class="switch">
+                            <input type="checkbox" id="notif-social" name="notif-social">
+                            <label for="notif-social" class="switch__label">
+                                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                <span>Actividad social (comentarios, menciones)</span>
+                            </label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-field">
+                    <legend>Horario de notificaciones</legend>
+                    <div class="switch">
+                        <input type="checkbox" id="notif-quiet" name="notif-quiet">
+                        <label for="notif-quiet" class="switch__label">
+                            <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                            <span>Modo no molestar</span>
+                        </label>
+                    </div>
+                    <div class="form-field form-field--inline">
+                        <label for="quiet-start">Desde</label>
+                        <input type="time" id="quiet-start" name="quiet-start" value="22:00">
+                        <label for="quiet-end">Hasta</label>
+                        <input type="time" id="quiet-end" name="quiet-end" value="08:00">
+                    </div>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn--primary">Guardar notificaciones</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="cuenta" class="settings-panel" aria-labelledby="cuenta-title">
+            <header>
+                <h3 id="cuenta-title">Cuenta y seguridad</h3>
+            </header>
+
+            <form class="form form--settings" method="dialog">
+                <fieldset class="form-field">
+                    <legend>Cambiar contraseña</legend>
+                    <p class="form-field__hint">Práctica sin guardado. Usa únicamente contraseñas de ejemplo.</p>
+                    <div class="form-field">
+                        <label for="current-password">Contraseña actual</label>
+                        <div class="form-field__password">
+                            <input type="password" id="current-password" required name="current-password" autocomplete="current-password" aria-describedby="current-password-error">
+                            <button type="button" class="password-toggle" aria-label="Mostrar contraseña" aria-pressed="false">
+                                <span class="password-toggle__icon" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                        <span class="form-field__error" id="current-password-error">Escribe la contraseña actual de ejemplo.</span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="new-password">Nueva contraseña</label>
+                        <div class="form-field__password">
+                            <input type="password" id="new-password" required minlength="8" pattern="(?=.*\p{Lu})(?=.*[0-9])(?=.*[\p{P}\p{S}]).{8,}" name="new-password" autocomplete="new-password" aria-describedby="new-password-hint new-password-error">
+                            <button type="button" class="password-toggle" aria-label="Mostrar contraseña" aria-pressed="false">
+                                <span class="password-toggle__icon" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                        <span class="form-field__error" id="new-password-error">Revisa los requisitos de la nueva contraseña.</span>
+                        <p id="new-password-hint" class="form-field__hint">Mínimo 8 caracteres, una mayúscula, un número y un símbolo</p>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="confirm-password">Confirmar nueva contraseña</label>
+                        <input type="password" id="confirm-password" required minlength="8" name="confirm-password" autocomplete="new-password" aria-describedby="confirm-password-error">
+                        <span class="form-field__error" id="confirm-password-error">Repite la contraseña de al menos 8 caracteres.</span>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn--primary">Actualizar contraseña</button>
+                    </div>
+                </fieldset>
+
+                <hr class="settings-divider">
+
+                <fieldset class="form-field">
+                    <legend>Sesiones activas</legend>
+                    <div class="sessions">
+                        <div class="session session--current">
+                            <div class="session__info">
+                                <strong>Sesión actual</strong>
+                                <span>Chrome en Windows - Madrid, España</span>
+                            </div>
+                            <span class="badge badge--active">Activa ahora</span>
+                        </div>
+                        <div class="session">
+                            <div class="session__info">
+                                <strong>Otra sesión</strong>
+                                <span>Safari en iPhone - Barcelona, España</span>
+                            </div>
+                            <span class="badge">Hace 2 días</span>
+                            <button type="button" class="btn btn--ghost btn--sm" aria-label="Cerrar sesión">Cerrar</button>
+                        </div>
+                        <div class="session">
+                            <div class="session__info">
+                                <strong>Otra sesión</strong>
+                                <span>Firefox en Linux - Valencia, España</span>
+                            </div>
+                            <span class="badge">Hace 1 semana</span>
+                            <button type="button" class="btn btn--ghost btn--sm" aria-label="Cerrar sesión">Cerrar</button>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn--danger">Cerrar todas las sesiones</button>
+                    </div>
+                </fieldset>
+
+                <hr class="settings-divider">
+
+                <fieldset class="form-field">
+                    <legend>Eliminar cuenta</legend>
+                    <p class="form-field__warning">Esta acción es irreversible. Se eliminarán todos tus datos, preferencias e historial.</p>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn--danger">Eliminar mi cuenta</button>
+                    </div>
+                </fieldset>
+            </form>
+
+            <div class="form-actions form-actions--logout">
+                <a href="login.html" class="btn btn--secondary">Cerrar sesión</a>
+            </div>
+        </section>
+
+        <section id="administracion" class="settings-panel" aria-labelledby="administracion-title">
+            <header>
+                <h3 id="administracion-title">Administración</h3>
+            </header>
+
+            <div class="admin-links">
+                <article class="admin-link-card">
+                    <header>
+                        <h4>Gestión de usuarios</h4>
+                        <p>Administra usuarios, roles y permisos del sistema</p>
+                    </header>
+                    <a href="gestion-usuarios.html" class="btn btn--primary">Ver usuarios</a>
+                </article>
+
+                <article class="admin-link-card">
+                    <header>
+                        <h4>Gestión de mensajes</h4>
+                        <p>Revisa y responde mensajes de contacto y soporte</p>
+                    </header>
+                    <a href="gestion-mensajes.html" class="btn btn--primary">Ver mensajes</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

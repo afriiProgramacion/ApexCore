@@ -1,0 +1,117 @@
+@use "../tools/mixins" as *;
+
+@layer components {
+  .card-team {
+    @include flex-column;
+    container-type: inline-size;
+    background: var(--bg-card);
+    color: var(--text-primary);
+    border-top: var(--spacing-2) solid var(--team-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+
+    @each $team in red-bull, mercedes, ferrari, mclaren, aston-martin, alpine, williams, haas, racing-bulls, audi, cadillac {
+      &--#{$team} {
+        --team-color: var(--team-#{$team});
+      }
+    }
+
+    &--ferrari {
+      --logo-filter: none;
+    }
+
+    &--mercedes, &--aston-martin, &--mclaren, &--haas {
+      --logo-width: min(42%, 9rem);
+      --logo-ratio: 42 / 32;
+    }
+
+    &__header {
+      @include flex-between;
+      gap: var(--spacing-3);
+      padding-inline: var(--spacing-4);
+      background-color: var(--team-header-bg);
+    }
+
+    &__logo {
+      width: var(--logo-width, min(32%, 6rem));
+      aspect-ratio: var(--logo-ratio, 1);
+      height: auto;
+      max-height: 6rem;
+      object-fit: cover;
+      flex-shrink: 0;
+      filter: var(--logo-filter, none);
+    }
+
+    &__name {
+      margin: var(--spacing-2) 0;
+      color: inherit;
+      font-size: var(--font-size-2xl);
+      font-weight: var(--font-weight-bold);
+    }
+
+    &__drivers {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-top: auto;
+    }
+
+    &__driver {
+      text-align: center;
+
+      img {
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+      }
+
+      figcaption {
+        padding: var(--spacing-3) var(--spacing-1);
+        font-size: var(--font-size-sm);
+        color: var(--text-secondary);
+        line-height: var(--line-height-tight);
+      }
+
+      strong {
+        display: block;
+        font-size: var(--font-size-lg);
+        color: var(--text-primary);
+      }
+    }
+
+    &__titles {
+      @include flex-between;
+      margin: 0 var(--spacing-4);
+      padding-block: var(--spacing-2);
+      border-top: var(--border-width-thin) solid var(--border-default);
+      gap: var(--spacing-2);
+      color: var(--text-secondary);
+      font-size: var(--font-size-sm);
+
+      strong {
+        font-size: var(--font-size-2xl);
+        color: var(--text-primary);
+      }
+    }
+
+    @container (min-width: 24rem) {
+      &__name {
+        font-size: var(--font-size-3xl);
+      }
+
+      &__driver strong {
+        display: inline;
+      }
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]):not(:has(#theme-light:checked)) {
+      --logo-filter: brightness(0) invert(1);
+    }
+  }
+
+  :root[data-theme="dark"], :root:has(#theme-dark:checked) {
+    --logo-filter: brightness(0) invert(1);
+  }
+}

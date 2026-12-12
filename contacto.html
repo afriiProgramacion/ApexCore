@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <title>ApexCore | Contacto</title>
+</head>
+<body class="dashboard-layout">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <aside class="sidebar">
+        <header class="sidebar__header">
+            <img src="assets/brand/img2.png" alt="" class="sidebar__logo">
+            <h1>ApexCore</h1>
+        </header>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pilotos.html">Pilotos</a></li>
+                <li><a href="escuderias.html">Escuderías</a></li>
+                <li><a href="academia.html">Academia</a></li>
+            </ul>
+        </nav>
+
+        <footer class="sidebar__footer">
+            <fieldset class="theme-picker">
+                <legend>Tema de esta página</legend>
+                <label><input type="radio" name="theme" id="theme-light"> Claro</label>
+                <label><input type="radio" name="theme" id="theme-dark"> Oscuro</label>
+                <label><input type="radio" name="theme" id="theme-system" checked> Sistema</label>
+            </fieldset>
+            <a href="configuracion.html">Configuración</a>
+        </footer>
+    </aside>
+
+    <main id="contenido">
+        <header class="dashboard-header">
+            <form class="search-form" role="search">
+                <input type="search" class="search-input"
+                placeholder="Buscar..."
+                aria-label="Buscar en ApexCore">
+            </form>
+
+            <a href="configuracion.html#perfil" class="profile-link">
+                <img src="assets/drivers/sainz.jpeg"
+                alt="Mi perfil"
+                class="profile-avatar">
+            </a>
+        </header>
+        <header class="form-header">
+            <h2>Contacto</h2>
+            <p>Envíanos tus dudas, sugerencias o comentarios</p>
+        </header>
+
+        <form class="form" method="dialog">
+            <p class="form-field__hint">Maqueta de práctica. Usa datos de ejemplo. Los campos se validan sin enviar información.</p>
+            <div class="form-field">
+                <label for="asunto">Asunto</label>
+                <select id="asunto" name="asunto" required aria-describedby="asunto-error">
+                    <option value="">Selecciona un tema</option>
+                    <option value="soporte">Soporte técnico</option>
+                    <option value="sugerencia">Sugerencia</option>
+                    <option value="colaboracion">Colaboración</option>
+                    <option value="otro">Otro</option>
+                </select>
+                <span class="form-field__error" id="asunto-error">Selecciona un asunto.</span>
+            </div>
+
+            <div class="form-field">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" pattern=".*\S.*" name="nombre" required autocomplete="name"
+                placeholder="Tu nombre" aria-describedby="nombre-error">
+                <span class="form-field__error" id="nombre-error">Escribe tu nombre.</span>
+            </div>
+
+            <div class="form-field">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" required autocomplete="email"
+                placeholder="tu@email.com" aria-describedby="email-error">
+                <span class="form-field__error" id="email-error">Escribe un correo válido, por ejemplo, nombre@ejemplo.com.</span>
+            </div>
+
+            <div class="form-field">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" required rows="6"
+                placeholder="Escribe tu mensaje aquí..." aria-describedby="mensaje-error"></textarea>
+                <span class="form-field__error" id="mensaje-error">Escribe un mensaje.</span>
+            </div>
+
+            <div class="form-field form-field--checkbox">
+                <label class="checkbox">
+                    <input type="checkbox" name="privacy" aria-describedby="privacy-error" value="1" required>
+                    <span class="checkbox__box" aria-hidden="true"></span>
+                    <span>He leído y acepto la política de privacidad</span>
+                </label>
+                <span class="form-field__error" id="privacy-error">Marca la casilla obligatoria para continuar.</span>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+                <button type="reset" class="btn btn--outline">Limpiar</button>
+            </div>
+        </form>
+    </main>
+
+</body>
+</html>

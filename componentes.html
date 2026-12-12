@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <title>ApexCore | Catálogo de componentes</title>
+</head>
+<body class="dashboard-layout">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <aside class="sidebar">
+        <header class="sidebar__header">
+            <img src="assets/brand/img2.png" alt="" class="sidebar__logo">
+            <h1>ApexCore</h1>
+        </header>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pilotos.html">Pilotos</a></li>
+                <li><a href="escuderias.html">Escuderías</a></li>
+                <li><a href="academia.html">Academia</a></li>
+                <li><a href="componentes.html" aria-current="page">Componentes</a></li>
+            </ul>
+        </nav>
+
+        <footer class="sidebar__footer">
+            <a href="configuracion.html">Configuración</a>
+        </footer>
+    </aside>
+
+    <main id="contenido">
+        <header class="dashboard-header">
+            <form class="search-form" role="search">
+                <input type="search" class="search-input" placeholder="Buscar..." aria-label="Buscar en ApexCore">
+            </form>
+            <a href="configuracion.html#perfil" class="profile-link">
+                <img src="assets/drivers/sainz.jpeg" alt="Mi perfil" class="profile-avatar">
+            </a>
+        </header>
+        <header class="catalog-header">
+            <h2>Catálogo de componentes</h2>
+            <p>Componentes reutilizables del sistema de diseño ApexCore</p>
+        </header>
+
+        <section class="catalog-section" aria-labelledby="theme-toggle-label">
+            <div class="catalog-section__header">
+                <h3 id="theme-toggle-label">Selector de tema</h3>
+                <div class="theme-toggle">
+                    <label><input type="radio" name="theme" id="theme-light"> Claro</label>
+                    <label><input type="radio" name="theme" id="theme-dark"> Oscuro</label>
+                    <label><input type="radio" name="theme" id="theme-system" checked> Sistema</label>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="buttons-title">
+            <header class="catalog-section__header">
+                <h3 id="buttons-title">Botones</h3>
+                <p>Usa Tab para ver el foco, pasa el puntero para ver el cambio de fondo y mantén pulsado para ver el estado activo.</p>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Primario</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="btn btn--primary">Botón primario</button>
+                        <button type="button" class="btn btn--primary" disabled>Deshabilitado</button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Secundario</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="btn btn--secondary">Botón secundario</button>
+                        <button type="button" class="btn btn--secondary" disabled>Deshabilitado</button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Outline</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="btn btn--outline">Botón outline</button>
+                        <button type="button" class="btn btn--outline" disabled>Deshabilitado</button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Ghost</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="btn btn--ghost">Botón ghost</button>
+                        <button type="button" class="btn btn--ghost" disabled>Deshabilitado</button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Danger</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="btn btn--danger">Botón danger</button>
+                        <button type="button" class="btn btn--danger" disabled>Deshabilitado</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="cards-title">
+            <header class="catalog-section__header">
+                <h3 id="cards-title">Tarjetas de piloto</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Mercedes</h4>
+                    <div class="component-card__preview">
+                        <article class="card-driver card-driver--mercedes">
+                            <img class="card-driver__photo" src="assets/drivers/antonelli.png" alt="">
+                            <h4 class="card-driver__name">Kimi Antonelli</h4>
+                            <p class="card-driver__team">Mercedes</p>
+                            <span class="card-driver__points">442 PTS</span>
+                        </article>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Red Bull</h4>
+                    <div class="component-card__preview">
+                        <article class="card-driver card-driver--red-bull">
+                            <img class="card-driver__photo" src="assets/drivers/verstappen.jpeg" alt="">
+                            <h4 class="card-driver__name">Max Verstappen</h4>
+                            <p class="card-driver__team">Red Bull</p>
+                            <span class="card-driver__points">341 PTS</span>
+                        </article>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Ferrari</h4>
+                    <div class="component-card__preview">
+                        <article class="card-driver card-driver--ferrari">
+                            <img class="card-driver__photo" src="assets/drivers/leclerc.jpeg" alt="">
+                            <h4 class="card-driver__name">Charles Leclerc</h4>
+                            <p class="card-driver__team">Ferrari</p>
+                            <span class="card-driver__points">262 PTS</span>
+                        </article>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">McLaren</h4>
+                    <div class="component-card__preview">
+                        <article class="card-driver card-driver--mclaren">
+                            <img class="card-driver__photo" src="assets/drivers/norris.jpeg" alt="">
+                            <h4 class="card-driver__name">Lando Norris</h4>
+                            <p class="card-driver__team">McLaren</p>
+                            <span class="card-driver__points">284 PTS</span>
+                        </article>
+                    </div>
+                </article>
+            </div>
+            <details>
+                <summary>Ver las demás variantes de color</summary>
+                <div class="component-grid">
+                    <article class="card-driver card-driver--cadillac">
+                        <img class="card-driver__photo" src="assets/drivers/checoperez.jpeg" alt="">
+                        <h4 class="card-driver__name">Sergio Pérez</h4>
+                        <p class="card-driver__team">Cadillac</p>
+                        <span class="card-driver__points">0 PTS</span>
+                    </article>
+                    <article class="card-driver card-driver--aston-martin">
+                        <img class="card-driver__photo" src="assets/drivers/Alonso.jpeg" alt="">
+                        <h4 class="card-driver__name">Fernando Alonso</h4>
+                        <p class="card-driver__team">Aston Martin</p>
+                        <span class="card-driver__points">7 PTS</span>
+                    </article>
+                    <article class="card-driver card-driver--williams">
+                        <img class="card-driver__photo" src="assets/drivers/albon.jpeg" alt="">
+                        <h4 class="card-driver__name">Alex Albon</h4>
+                        <p class="card-driver__team">Williams</p>
+                        <span class="card-driver__points">5 PTS</span>
+                    </article>
+                    <article class="card-driver card-driver--alpine">
+                        <img class="card-driver__photo" src="assets/drivers/gasli.jpeg" alt="">
+                        <h4 class="card-driver__name">Pierre Gasly</h4>
+                        <p class="card-driver__team">Alpine</p>
+                        <span class="card-driver__points">54 PTS</span>
+                    </article>
+                    <article class="card-driver card-driver--haas">
+                        <img class="card-driver__photo" src="assets/drivers/ocon.jpeg" alt="">
+                        <h4 class="card-driver__name">Esteban Ocon</h4>
+                        <p class="card-driver__team">Haas</p>
+                        <span class="card-driver__points">7 PTS</span>
+                    </article>
+                    <article class="card-driver card-driver--racing-bulls">
+                        <img class="card-driver__photo" src="assets/drivers/linvlad.jpeg" alt="">
+                        <h4 class="card-driver__name">Arvid Lindblad</h4>
+                        <p class="card-driver__team">Racing Bulls</p>
+                        <span class="card-driver__points">38 PTS</span>
+                    </article>
+                    <article class="card-driver card-driver--audi">
+                        <img class="card-driver__photo" src="assets/drivers/Hulkenberg.jpeg" alt="">
+                        <h4 class="card-driver__name">Nico Hülkenberg</h4>
+                        <p class="card-driver__team">Audi</p>
+                        <span class="card-driver__points">14 PTS</span>
+                    </article>
+                </div>
+            </details>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="team-cards-title">
+            <header class="catalog-section__header">
+                <h3 id="team-cards-title">Tarjetas de escudería</h3>
+            </header>
+            <div class="component-grid">
+                <article class="card-team card-team--red-bull">
+                    <header class="card-team__header">
+                        <h4 class="card-team__name">Red Bull Racing</h4>
+                        <img class="card-team__logo" src="assets/escuderias/red-bull.webp" alt="" width="1024" height="1024">
+                    </header>
+                    <div class="card-team__drivers">
+                        <figure class="card-team__driver">
+                            <img src="assets/drivers/verstappen.jpeg" alt="" loading="lazy">
+                            <figcaption>Max <strong>Verstappen</strong></figcaption>
+                        </figure>
+                        <figure class="card-team__driver">
+                            <img src="assets/drivers/hadjar.jpeg" alt="" loading="lazy">
+                            <figcaption>Isack <strong>Hadjar</strong></figcaption>
+                        </figure>
+                    </div>
+                    <p class="card-team__titles">Campeonatos de constructores <strong>6</strong></p>
+                </article>
+                <article class="card-team card-team--ferrari">
+                    <header class="card-team__header">
+                        <h4 class="card-team__name">Ferrari</h4>
+                        <img class="card-team__logo" src="assets/escuderias/ferrari.webp" alt="" width="1024" height="1024">
+                    </header>
+                    <div class="card-team__drivers">
+                        <figure class="card-team__driver">
+                            <img src="assets/drivers/leclerc.jpeg" alt="" loading="lazy">
+                            <figcaption>Charles <strong>Leclerc</strong></figcaption>
+                        </figure>
+                        <figure class="card-team__driver">
+                            <img src="assets/drivers/hamilton.jpeg" alt="" loading="lazy">
+                            <figcaption>Lewis <strong>Hamilton</strong></figcaption>
+                        </figure>
+                    </div>
+                    <p class="card-team__titles">Campeonatos de constructores <strong>16</strong></p>
+                </article>
+            </div>
+            <details>
+                <summary>Ver las demás variantes de color</summary>
+                <div class="component-grid">
+                    <article class="card-team card-team--mercedes">
+                        <header class="card-team__header">
+                            <h4 class="card-team__name">Mercedes</h4>
+                            <img class="card-team__logo" src="assets/escuderias/mercedes.webp" alt="" width="1024" height="1024">
+                        </header>
+                        <div class="card-team__drivers">
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/rusell.jpeg" alt="" loading="lazy">
+                                <figcaption>George <strong>Russell</strong></figcaption>
+                            </figure>
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/antonelli.jpeg" alt="" loading="lazy">
+                                <figcaption>Kimi <strong>Antonelli</strong></figcaption>
+                            </figure>
+                        </div>
+                        <p class="card-team__titles">Campeonatos de constructores <strong>8</strong></p>
+                    </article>
+                    <article class="card-team card-team--mclaren">
+                        <header class="card-team__header">
+                            <h4 class="card-team__name">McLaren</h4>
+                            <img class="card-team__logo" src="assets/escuderias/mclaren.webp" alt="" width="1024" height="1024">
+                        </header>
+                        <div class="card-team__drivers">
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/norris.jpeg" alt="" loading="lazy">
+                                <figcaption>Lando <strong>Norris</strong></figcaption>
+                            </figure>
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/piastri.jpeg" alt="" loading="lazy">
+                                <figcaption>Oscar <strong>Piastri</strong></figcaption>
+                            </figure>
+                        </div>
+                        <p class="card-team__titles">Campeonatos de constructores <strong>8</strong></p>
+                    </article>
+                    <article class="card-team card-team--aston-martin">
+                        <header class="card-team__header">
+                            <h4 class="card-team__name">Aston Martin</h4>
+                            <img class="card-team__logo" src="assets/escuderias/aston-martin.webp" alt="" width="1024" height="1024">
+                        </header>
+                        <div class="card-team__drivers">
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/Alonso.jpeg" alt="" loading="lazy">
+                                <figcaption>Fernando <strong>Alonso</strong></figcaption>
+                            </figure>
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/stroll.jpeg" alt="" loading="lazy">
+                                <figcaption>Lance <strong>Stroll</strong></figcaption>
+                            </figure>
+                        </div>
+                        <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+                    </article>
+                    <article class="card-team card-team--alpine">
+                        <header class="card-team__header">
+                            <h4 class="card-team__name">Alpine</h4>
+                            <img class="card-team__logo" src="assets/escuderias/alpine.webp" alt="" width="1024" height="1024">
+                        </header>
+                        <div class="card-team__drivers">
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/gasli.jpeg" alt="" loading="lazy">
+                                <figcaption>Pierre <strong>Gasly</strong></figcaption>
+                            </figure>
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/colapinto.jpeg" alt="" loading="lazy">
+                                <figcaption>Franco <strong>Colapinto</strong></figcaption>
+                            </figure>
+                        </div>
+                        <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+                    </article>
+                    <article class="card-team card-team--williams">
+                        <header class="card-team__header">
+                            <h4 class="card-team__name">Williams</h4>
+                            <img class="card-team__logo" src="assets/escuderias/williams.webp" alt="" width="1024" height="1024">
+                        </header>
+                        <div class="card-team__drivers">
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/albon.jpeg" alt="" loading="lazy">
+                                <figcaption>Alex <strong>Albon</strong></figcaption>
+                            </figure>
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/carlossainz.jpeg" alt="" loading="lazy">
+                                <figcaption>Carlos <strong>Sainz</strong></figcaption>
+                            </figure>
+                        </div>
+                        <p class="card-team__titles">Campeonatos de constructores <strong>9</strong></p>
+                    </article>
+                    <article class="card-team card-team--haas">
+                        <header class="card-team__header">
+                            <h4 class="card-team__name">Haas</h4>
+                            <img class="card-team__logo" src="assets/escuderias/haas.webp" alt="" width="1024" height="1024">
+                        </header>
+                        <div class="card-team__drivers">
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/ocon.jpeg" alt="" loading="lazy">
+                                <figcaption>Esteban <strong>Ocon</strong></figcaption>
+                            </figure>
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/Bearman.jpeg" alt="" loading="lazy">
+                                <figcaption>Oliver <strong>Bearman</strong></figcaption>
+                            </figure>
+                        </div>
+                        <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+                    </article>
+                    <article class="card-team card-team--racing-bulls">
+                        <header class="card-team__header">
+                            <h4 class="card-team__name">Racing Bulls</h4>
+                            <img class="card-team__logo" src="assets/escuderias/racing-bulls.webp" alt="" width="1024" height="1024">
+                        </header>
+                        <div class="card-team__drivers">
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/linvlad.jpeg" alt="" loading="lazy">
+                                <figcaption>Arvid <strong>Lindblad</strong></figcaption>
+                            </figure>
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/lawson.jpeg" alt="" loading="lazy">
+                                <figcaption>Liam <strong>Lawson</strong></figcaption>
+                            </figure>
+                        </div>
+                        <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+                    </article>
+                    <article class="card-team card-team--audi">
+                        <header class="card-team__header">
+                            <h4 class="card-team__name">Audi</h4>
+                            <img class="card-team__logo" src="assets/escuderias/audi.webp" alt="" width="1024" height="1024">
+                        </header>
+                        <div class="card-team__drivers">
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/Hulkenberg.jpeg" alt="" loading="lazy">
+                                <figcaption>Nico <strong>Hülkenberg</strong></figcaption>
+                            </figure>
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/Bortoleto.jpeg" alt="" loading="lazy">
+                                <figcaption>Gabriel <strong>Bortoleto</strong></figcaption>
+                            </figure>
+                        </div>
+                        <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+                    </article>
+                    <article class="card-team card-team--cadillac">
+                        <header class="card-team__header">
+                            <h4 class="card-team__name">Cadillac</h4>
+                            <img class="card-team__logo" src="assets/escuderias/cadillac.webp" alt="" width="1024" height="1024">
+                        </header>
+                        <div class="card-team__drivers">
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/checoperez.jpeg" alt="" loading="lazy">
+                                <figcaption>Sergio <strong>Pérez</strong></figcaption>
+                            </figure>
+                            <figure class="card-team__driver">
+                                <img src="assets/drivers/bottas.jpeg" alt="" loading="lazy">
+                                <figcaption>Valtteri <strong>Bottas</strong></figcaption>
+                            </figure>
+                        </div>
+                        <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+                    </article>
+                </div>
+            </details>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="forms-title">
+            <header class="catalog-section__header">
+                <h3 id="forms-title">Campos de formulario</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Texto</h4>
+                    <div class="component-card__preview form-field">
+                        <label for="demo-text">Nombre</label>
+                        <input type="text" id="demo-text" placeholder="Tu nombre">
+                        <input type="text" aria-label="Nombre deshabilitado" placeholder="Deshabilitado" disabled>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Correo electrónico</h4>
+                    <div class="component-card__preview form-field">
+                        <label for="demo-email">Email</label>
+                        <input type="email" id="demo-email" placeholder="tu@email.com">
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Contraseña</h4>
+                    <div class="component-card__preview form-field">
+                        <label for="demo-password">Contraseña</label>
+                        <div class="form-field__password">
+                            <input type="password" id="demo-password" placeholder="Mínimo 8 caracteres">
+                            <button type="button" class="password-toggle" aria-label="Mostrar contraseña" aria-pressed="false">
+                                <span class="password-toggle__icon" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Select</h4>
+                    <div class="component-card__preview form-field">
+                        <label for="demo-select">Escudería</label>
+                        <select id="demo-select" class="form-select">
+                            <option value="">Selecciona...</option>
+                            <option value="redbull">Red Bull</option>
+                            <option value="ferrari">Ferrari</option>
+                            <option value="mercedes">Mercedes</option>
+                        </select>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Checkbox</h4>
+                    <div class="component-card__preview form-field form-field--checkbox">
+                        <label class="checkbox">
+                            <input type="checkbox" name="demo-check" value="1">
+                            <span class="checkbox__box" aria-hidden="true"></span>
+                            <span>Acepto los términos</span>
+                        </label>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Radio</h4>
+                    <div class="component-card__preview form-field">
+                        <div class="radio-group">
+                            <label class="radio">
+                                <input type="radio" name="demo-radio" value="light" id="radio-light">
+                                <span class="radio__box" aria-hidden="true"></span>
+                                <span>Claro</span>
+                            </label>
+                            <label class="radio">
+                                <input type="radio" name="demo-radio" value="dark" id="radio-dark" checked>
+                                <span class="radio__box" aria-hidden="true"></span>
+                                <span>Oscuro</span>
+                            </label>
+                        </div>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Switch</h4>
+                    <div class="component-card__preview form-field">
+                        <div class="switch">
+                            <input type="checkbox" id="demo-switch" checked>
+                            <label for="demo-switch" class="switch__label">
+                                <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                <span>Notificaciones</span>
+                            </label>
+                        </div>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Estado de error</h4>
+                    <div class="component-card__preview form-field">
+                        <label for="demo-error">Email</label>
+                        <input type="email" id="demo-error" value="email-invalido" aria-invalid="true" aria-describedby="demo-error-text">
+                        <span id="demo-error-text" class="form-field__error">Formato de email inválido</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="search-title">
+            <header class="catalog-section__header">
+                <h3 id="search-title">Buscador</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Búsqueda principal</h4>
+                    <div class="component-card__preview">
+                        <form class="search-form" role="search">
+                            <input type="search" class="search-input" placeholder="Buscar..." aria-label="Buscar en ApexCore">
+                        </form>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="avatar-title">
+            <header class="catalog-section__header">
+                <h3 id="avatar-title">Avatar</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Avatar usuario</h4>
+                    <div class="component-card__preview">
+                        <a href="configuracion.html#perfil" class="profile-link">
+                            <img src="assets/drivers/sainz.jpeg" alt="Mi perfil" class="profile-avatar">
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="navigation-title">
+            <header class="catalog-section__header">
+                <h3 id="navigation-title">Navegación</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Navegación lateral</h4>
+                    <div class="component-card__preview">
+                        <nav class="sidebar sidebar--sample" aria-label="Ejemplo de navegación">
+                            <ul>
+                                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                                <li><a href="pilotos.html">Pilotos</a></li>
+                                <li><a href="escuderias.html">Escuderías</a></li>
+                                <li><a href="academia.html">Academia</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Paginación</h4>
+                    <div class="component-card__preview">
+                        <nav class="pagination" aria-label="Paginación">
+                            <ul>
+                                <li><button type="button" aria-label="Página anterior" disabled>« Anterior</button></li>
+                                <li><button type="button" aria-current="page">1</button></li>
+                                <li><button type="button" aria-label="Página 2">2</button></li>
+                                <li><button type="button" aria-label="Página 3">3</button></li>
+                                <li><button type="button" aria-label="Página siguiente">Siguiente »</button></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="academy-title">
+            <header class="catalog-section__header">
+                <h3 id="academy-title">Academia</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Sección activa</h4>
+                    <div class="component-card__preview">
+                        <a href="seccion1.html" class="academy-section academy-section--active">Sección 1</a>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Sección bloqueada</h4>
+                    <div class="component-card__preview">
+                        <div class="academy-section academy-section--locked">
+                            Sección 2
+                            <span role="img" aria-label="Bloqueada">🔒</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Nodo lección activo</h4>
+                    <div class="component-card__preview">
+                        <a href="ejercicio1.html" class="lesson-node lesson-node--active" aria-label="Lección activa">
+                            <img src="assets/academy/star.png" alt="">
+                        </a>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Nodo lección bloqueado</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="lesson-node lesson-node--locked" disabled aria-label="Lección bloqueada">
+                            <img src="assets/academy/libro.png" alt="">
+                        </button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Nodo lección completado</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="lesson-node lesson-node--completed" disabled aria-label="Lección completada">
+                            <img src="assets/academy/bandera-cuadros.png" alt="">
+                        </button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Nodo recompensa</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="lesson-node lesson-node--reward" disabled aria-label="Recompensa">
+                            <img src="assets/academy/trofeo.png" alt="">
+                        </button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Banner academia</h4>
+                    <div class="component-card__preview">
+                        <div class="academy-banner">
+                            <img src="assets/drivers/sennna.jpeg" alt="Ayrton Senna">
+                            <section class="academy-banner__content">
+                                <h5 class="academy-banner__title">Tu camino hacia la Fórmula 1</h5>
+                                <p>Descubre los secretos del automovilismo, completa lecciones y demuestra tus conocimientos.</p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="exercise-title">
+            <header class="catalog-section__header">
+                <h3 id="exercise-title">Ejercicio</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Opción neumático blando</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="exercise-option exercise-option--soft">
+                            <img class="exercise-option__icon" src="assets/academy/rojo.png" alt="">
+                            <span>Neumáticos<br>blandos</span>
+                        </button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Opción neumático medio</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="exercise-option exercise-option--medium">
+                            <img class="exercise-option__icon" src="assets/academy/amarillo.png" alt="">
+                            <span>Neumáticos<br>medios</span>
+                        </button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Opción neumático intermedio</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="exercise-option exercise-option--intermediate">
+                            <img class="exercise-option__icon" src="assets/academy/verde.png" alt="">
+                            <span>Neumáticos<br>intermedios</span>
+                        </button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Opción neumático lluvia</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="exercise-option exercise-option--wet">
+                            <img class="exercise-option__icon" src="assets/academy/azul.png" alt="">
+                            <span>Neumáticos<br>de lluvia</span>
+                        </button>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Opción condición pista</h4>
+                    <div class="component-card__preview">
+                        <button type="button" class="exercise-option">
+                            Carrera en seco
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="progress-title">
+            <header class="catalog-section__header">
+                <h3 id="progress-title">Indicadores de progreso</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Progreso 0%</h4>
+                    <div class="component-card__preview">
+                        <progress value="0" max="5" aria-label="Progreso"></progress>
+                        <p>0 de 5 lecciones completadas</p>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Progreso 60%</h4>
+                    <div class="component-card__preview">
+                        <progress value="3" max="5" aria-label="Progreso"></progress>
+                        <p>3 de 5 lecciones completadas</p>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Progreso 100%</h4>
+                    <div class="component-card__preview">
+                        <progress value="5" max="5" aria-label="Progreso"></progress>
+                        <p>5 de 5 lecciones completadas</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="badges-title">
+            <header class="catalog-section__header">
+                <h3 id="badges-title">Etiquetas</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Estados usuario</h4>
+                    <div class="component-card__preview">
+                        <span class="badge badge--admin">Admin</span>
+                        <span class="badge badge--moderator">Moderador</span>
+                        <span class="badge badge--user">Usuario</span>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Estados actividad</h4>
+                    <div class="component-card__preview">
+                        <span class="badge badge--active">Activo</span>
+                        <span class="badge badge--inactive">Inactivo</span>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Estados mensaje</h4>
+                    <div class="component-card__preview">
+                        <span class="badge badge--new">Nuevo</span>
+                        <span class="badge badge--read">Leído</span>
+                        <span class="badge badge--replied">Respondido</span>
+                        <span class="badge badge--archived">Archivado</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="config-title">
+            <header class="catalog-section__header">
+                <h3 id="config-title">Configuración</h3>
+            </header>
+            <div class="component-grid">
+                <article class="component-card">
+                    <h4 class="component-card__name">Cambio de avatar</h4>
+                    <div class="component-card__preview">
+                        <div class="form-field">
+                            <label for="demo-avatar-input">Avatar</label>
+                            <div class="avatar-upload">
+                                <img src="assets/drivers/sainz.jpeg" alt="Avatar actual" class="avatar-upload__preview">
+                                <label for="demo-avatar-input" class="btn btn--secondary">Cambiar avatar</label>
+                                <input type="file" id="demo-avatar-input" name="avatar" accept="image/*" class="avatar-upload__input">
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Selector de tema</h4>
+                    <div class="component-card__preview">
+                        <a href="#theme-toggle-label">Ir al selector de tema del catálogo</a>
+                    </div>
+                </article>
+                <article class="component-card">
+                    <h4 class="component-card__name">Switch notificaciones</h4>
+                    <div class="component-card__preview">
+                        <div class="switch-group">
+                            <div class="switch">
+                                <input type="checkbox" id="demo-notif-email" checked>
+                                <label for="demo-notif-email" class="switch__label">
+                                    <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                    <span>Correo electrónico</span>
+                                </label>
+                            </div>
+                            <div class="switch">
+                                <input type="checkbox" id="demo-notif-push">
+                                <label for="demo-notif-push" class="switch__label">
+                                    <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+                                    <span>Push</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="catalog-section">
+            <h3>Inicio</h3>
+            <div class="component-grid">
+                <section class="next-gp" aria-label="Información destacada">
+                    <img class="next-gp__image" src="assets/circuits/circuitoB.jpg" alt="Circuito de Bahrein">
+                    <article class="next-gp__info">
+                        <h4 class="next-gp__title">SIGUIENTE GP</h4>
+                        <h5 class="next-gp__name">Gran Premio de Bahrein (provisional)</h5>
+                        <p>Disputado en el Circuito Internacional de Sakhir, el GP de Baréin destaca por sus carreras nocturnas, largas rectas y exigentes frenadas en pleno desierto.</p>
+                    </article>
+                </section>
+
+                <section class="race-calendar">
+                    <h4 class="race-calendar__title">Calendario 2027</h4>
+                    <p class="race-calendar__subtitle">Lista de Grandes Premios</p>
+                    <ol class="race-calendar__list">
+                        <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/barein.webp" alt="Bandera de Bahrein">GP de Baréin</li>
+                        <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/arabia-saudi.webp" alt="Bandera de Arabia Saudita">GP de Arabia Saudita</li>
+                        <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/Australia.webp" alt="Bandera de Australia">GP de Australia</li>
+                        <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/Japan.webp" alt="Bandera de Japón">GP de Japón</li>
+                        <li class="race-calendar__item"><img class="race-calendar__flag" src="assets/flags/China.svg" alt="Bandera de China">GP de China</li>
+                    </ol>
+
+                    <div class="world-champion">
+                        <h4 class="world-champion__title">Campeón del mundo</h4>
+                        <article class="world-champion__content">
+                            <img class="world-champion__image" src="assets/drivers/champion.jpeg" alt="Andrea Kimi Antonelli">
+                            <div class="world-champion__info">
+                                <h5 class="world-champion__name">Andrea Kimi Antonelli</h5>
+                                <p class="world-champion__description">Piloto italiano de la escudería Mercedes-AMG Petronas</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </section>
+        <section class="catalog-section">
+            <h3>Tipografía · Titillium Web</h3>
+            <p>Texto normal · <strong>Texto destacado</strong></p>
+            <p class="catalog-section__sample">ApexCore</p>
+        </section>
+    </main>
+
+</body>
+</html>

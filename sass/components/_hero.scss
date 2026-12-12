@@ -1,17 +1,83 @@
-@use '../settings/variables' as *; 
+// ======================================================
+// APEXCORE — HERO COMPONENT
+// ======================================================
 
-.featured {
-    width: 100%;
-    padding-top: $spacing-8;
-img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 21/9;
-    object-fit: cover;
-    border-radius: $radius-xl;
-    max-height: 300px;
-    max-width: 1000px;
-    margin: auto;
-}
-}
+@use "../tools/mixins" as *;
 
+@layer components {
+  .featured {
+    width: 100%;
+    padding-top: var(--spacing-8);
+
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 21 / 9;
+      object-fit: cover;
+      border-radius: var(--radius-xl);
+      max-height: 18.75rem;
+      max-width: 62.5rem;
+      margin: auto;
+    }
+  }
+
+  .next-gp {
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-sidebar);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-3);
+    gap: var(--spacing-4);
+    width: 100%;
+    max-width: 56.25rem;
+    margin-inline: auto;
+    color: var(--text-inverse);
+    overflow: hidden;
+
+    &__image {
+      width: 35%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      flex-shrink: 0;
+    }
+
+    &__info {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      flex: 1;
+      gap: var(--spacing-2);
+      text-align: center;
+    }
+
+    &__title {
+      font-size: var(--font-size-xl);
+      font-weight: var(--font-weight-bold);
+      color: var(--text-inverse);
+      margin: 0;
+    }
+
+    &__name {
+      font-size: var(--font-size-lg);
+      font-weight: var(--font-weight-semibold);
+      color: var(--text-inverse);
+      margin: 0;
+    }
+
+    &__info p {
+      font-size: var(--font-size-sm);
+      color: var(--neutral-200);
+      margin: 0;
+    }
+  }
+  @include until('md') {
+    .next-gp {
+      flex-direction: column;
+
+      &__image {
+        width: 100%;
+      }
+    }
+  }
+}

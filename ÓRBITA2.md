@@ -3,7 +3,7 @@
 ## 1. Enlaces
 
 - **Figma:** [https://www.figma.com/design/DAunPiULld1QmrHOPRYdXY/Wireframes-ApexCore](https://www.figma.com/design/DAunPiULld1QmrHOPRYdXY/Wireframes-ApexCore)
-- **Repositorio GitHub:** PENDIENTE DE AÑADIR.
+- **Repositorio GitHub:** [ApexCore](https://github.com/afriiProgramacion/ApexCore)
 - **Registro de IA:** [CHANGELOG.md](./CHANGELOG.md)
 
 ## 2. Organización del archivo Figma

@@ -1,0 +1,39 @@
+@use "../tools/mixins" as *;
+
+@layer objects {
+  .drivers-grid,
+  .pilots-grid,
+  .teams-grid,
+  .component-grid {
+    display: grid;
+    gap: var(--spacing-4);
+    grid-template-columns: minmax(0, 1fr);
+
+    @include from('md') {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .teams-grid,
+  .component-grid,
+  .pilots-grid {
+    @include from('xl') {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .pilots-grid {
+    @include from('full') {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .drivers-grid {
+    max-width: 65.625rem;
+    margin-inline: auto;
+
+    @include from('wide') {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+}

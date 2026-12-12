@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <title>ApexCore | Escuderías</title>
+</head>
+<body class="dashboard-layout">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <aside class="sidebar">
+        <header class="sidebar__header">
+            <img src="assets/brand/img2.png" alt="" class="sidebar__logo">
+            <h1>ApexCore</h1>
+        </header>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pilotos.html">Pilotos</a></li>
+                <li><a href="escuderias.html" aria-current="page">Escuderías</a></li>
+                <li><a href="academia.html">Academia</a></li>
+            </ul>
+        </nav>
+        <footer class="sidebar__footer">
+            <fieldset class="theme-picker">
+                <legend>Tema de esta página</legend>
+                <label><input type="radio" name="theme" id="theme-light"> Claro</label>
+                <label><input type="radio" name="theme" id="theme-dark"> Oscuro</label>
+                <label><input type="radio" name="theme" id="theme-system" checked> Sistema</label>
+            </fieldset>
+            <a href="configuracion.html">Configuración</a>
+        </footer>
+    </aside>
+
+    <main id="contenido">
+        <header class="dashboard-header">
+            <h2>Escuderías</h2>
+            <form class="search-form" role="search">
+                <input type="search" class="search-input"
+                placeholder="Buscar..."
+                aria-label="Buscar en ApexCore">
+            </form>
+
+            <a href="configuracion.html#perfil" class="profile-link">
+                <img src="assets/drivers/sainz.jpeg"
+                alt="Mi perfil"
+                class="profile-avatar">
+            </a>
+        </header>
+        <section aria-label="Escuderías" class="teams-grid">
+            <article class="card-team card-team--red-bull">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Red Bull Racing</h3>
+                    <img class="card-team__logo" src="assets/escuderias/red-bull.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/verstappen.jpeg" alt="" loading="lazy">
+                        <figcaption>Max <strong>Verstappen</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/hadjar.jpeg" alt="" loading="lazy">
+                        <figcaption>Isack <strong>Hadjar</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>6</strong></p>
+            </article>
+            <article class="card-team card-team--mercedes">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Mercedes</h3>
+                    <img class="card-team__logo" src="assets/escuderias/mercedes.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/rusell.jpeg" alt="" loading="lazy">
+                        <figcaption>George <strong>Russell</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/antonelli.jpeg" alt="" loading="lazy">
+                        <figcaption>Kimi <strong>Antonelli</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>8</strong></p>
+            </article>
+            <article class="card-team card-team--ferrari">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Ferrari</h3>
+                    <img class="card-team__logo" src="assets/escuderias/ferrari.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/leclerc.jpeg" alt="" loading="lazy">
+                        <figcaption>Charles <strong>Leclerc</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/hamilton.jpeg" alt="" loading="lazy">
+                        <figcaption>Lewis <strong>Hamilton</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>16</strong></p>
+            </article>
+            <article class="card-team card-team--mclaren">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">McLaren</h3>
+                    <img class="card-team__logo" src="assets/escuderias/mclaren.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/norris.jpeg" alt="" loading="lazy">
+                        <figcaption>Lando <strong>Norris</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/piastri.jpeg" alt="" loading="lazy">
+                        <figcaption>Oscar <strong>Piastri</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>8</strong></p>
+            </article>
+            <article class="card-team card-team--aston-martin">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Aston Martin</h3>
+                    <img class="card-team__logo" src="assets/escuderias/aston-martin.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/Alonso.jpeg" alt="" loading="lazy">
+                        <figcaption>Fernando <strong>Alonso</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/stroll.jpeg" alt="" loading="lazy">
+                        <figcaption>Lance <strong>Stroll</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+            </article>
+            <article class="card-team card-team--alpine">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Alpine</h3>
+                    <img class="card-team__logo" src="assets/escuderias/alpine.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/gasli.jpeg" alt="" loading="lazy">
+                        <figcaption>Pierre <strong>Gasly</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/colapinto.jpeg" alt="" loading="lazy">
+                        <figcaption>Franco <strong>Colapinto</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+            </article>
+            <article class="card-team card-team--williams">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Williams</h3>
+                    <img class="card-team__logo" src="assets/escuderias/williams.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/albon.jpeg" alt="" loading="lazy">
+                        <figcaption>Alex <strong>Albon</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/carlossainz.jpeg" alt="" loading="lazy">
+                        <figcaption>Carlos <strong>Sainz</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>9</strong></p>
+            </article>
+            <article class="card-team card-team--haas">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Haas</h3>
+                    <img class="card-team__logo" src="assets/escuderias/haas.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/ocon.jpeg" alt="" loading="lazy">
+                        <figcaption>Esteban <strong>Ocon</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/Bearman.jpeg" alt="" loading="lazy">
+                        <figcaption>Oliver <strong>Bearman</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+            </article>
+            <article class="card-team card-team--racing-bulls">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Racing Bulls</h3>
+                    <img class="card-team__logo" src="assets/escuderias/racing-bulls.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/linvlad.jpeg" alt="" loading="lazy">
+                        <figcaption>Arvid <strong>Lindblad</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/lawson.jpeg" alt="" loading="lazy">
+                        <figcaption>Liam <strong>Lawson</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+            </article>
+            <article class="card-team card-team--audi">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Audi</h3>
+                    <img class="card-team__logo" src="assets/escuderias/audi.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/Hulkenberg.jpeg" alt="" loading="lazy">
+                        <figcaption>Nico <strong>Hülkenberg</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/Bortoleto.jpeg" alt="" loading="lazy">
+                        <figcaption>Gabriel <strong>Bortoleto</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+            </article>
+            <article class="card-team card-team--cadillac">
+                <header class="card-team__header">
+                    <h3 class="card-team__name">Cadillac</h3>
+                    <img class="card-team__logo" src="assets/escuderias/cadillac.webp" alt="" width="1024" height="1024">
+                </header>
+                <div class="card-team__drivers">
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/checoperez.jpeg" alt="" loading="lazy">
+                        <figcaption>Sergio <strong>Pérez</strong></figcaption>
+                    </figure>
+                    <figure class="card-team__driver">
+                        <img src="assets/drivers/bottas.jpeg" alt="" loading="lazy">
+                        <figcaption>Valtteri <strong>Bottas</strong></figcaption>
+                    </figure>
+                </div>
+                <p class="card-team__titles">Campeonatos de constructores <strong>0</strong></p>
+            </article>
+        </section>
+    </main>
+
+</body>
+</html>

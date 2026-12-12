@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
+    <title>ApexCore | Gestión de usuarios</title>
+</head>
+<body class="dashboard-layout">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <aside class="sidebar">
+        <header class="sidebar__header">
+            <img src="assets/brand/img2.png" alt="" class="sidebar__logo">
+            <h1>ApexCore</h1>
+        </header>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pilotos.html">Pilotos</a></li>
+                <li><a href="escuderias.html">Escuderías</a></li>
+                <li><a href="academia.html">Academia</a></li>
+            </ul>
+        </nav>
+
+        <footer class="sidebar__footer">
+            <fieldset class="theme-picker">
+                <legend>Tema de esta página</legend>
+                <label><input type="radio" name="theme" id="theme-light"> Claro</label>
+                <label><input type="radio" name="theme" id="theme-dark"> Oscuro</label>
+                <label><input type="radio" name="theme" id="theme-system" checked> Sistema</label>
+            </fieldset>
+            <a href="configuracion.html">Configuración</a>
+        </footer>
+    </aside>
+
+    <main id="contenido">
+        <header class="dashboard-header">
+            <form class="search-form" role="search">
+                <input type="search" class="search-input"
+                placeholder="Buscar..."
+                aria-label="Buscar en ApexCore">
+            </form>
+
+            <a href="configuracion.html#perfil" class="profile-link">
+                <img src="assets/drivers/sainz.jpeg"
+                alt="Mi perfil"
+                class="profile-avatar">
+            </a>
+        </header>
+        <header class="admin-header">
+            <h2>Gestión de usuarios</h2>
+            <div class="admin-header__actions">
+                <input type="search" class="search-input search-input--sm" placeholder="Buscar usuario..." aria-label="Buscar usuario">
+                <button type="button" class="btn btn--primary">Nuevo usuario</button>
+            </div>
+        </header>
+
+        <div class="admin-table__wrapper" tabindex="0" role="region" aria-label="Listado de usuarios">
+            <table class="admin-table">
+                <caption class="visually-hidden">Gestión de usuarios</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Usuario</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Rol</th>
+                        <th scope="col">Estado</th>
+                        <th scope="col">Último acceso</th>
+                        <th scope="col">Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">
+                            <div class="user-cell">
+                                <img src="assets/drivers/verstappen.jpeg" alt="" class="user-cell__avatar">
+                                <span>Max Verstappen</span>
+                            </div>
+                        </th>
+                        <td>max@redbull.com</td>
+                        <td><span class="badge badge--admin">Admin</span></td>
+                        <td><span class="badge badge--active">Activo</span></td>
+                        <td>Hace 2 horas</td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Editar Max Verstappen">Editar</button>
+                                <button type="button" class="btn btn--danger btn--sm" aria-label="Eliminar Max Verstappen">Eliminar</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">
+                            <div class="user-cell">
+                                <img src="assets/drivers/leclerc.jpeg" alt="" class="user-cell__avatar">
+                                <span>Charles Leclerc</span>
+                            </div>
+                        </th>
+                        <td>charles@ferrari.com</td>
+                        <td><span class="badge badge--user">Usuario</span></td>
+                        <td><span class="badge badge--active">Activo</span></td>
+                        <td>Hace 1 día</td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Editar Charles Leclerc">Editar</button>
+                                <button type="button" class="btn btn--danger btn--sm" aria-label="Eliminar Charles Leclerc">Eliminar</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">
+                            <div class="user-cell">
+                                <img src="assets/drivers/norris.jpeg" alt="" class="user-cell__avatar">
+                                <span>Lando Norris</span>
+                            </div>
+                        </th>
+                        <td>lando@mclaren.com</td>
+                        <td><span class="badge badge--user">Usuario</span></td>
+                        <td><span class="badge badge--inactive">Inactivo</span></td>
+                        <td>Hace 15 días</td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Editar Lando Norris">Editar</button>
+                                <button type="button" class="btn btn--danger btn--sm" aria-label="Eliminar Lando Norris">Eliminar</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">
+                            <div class="user-cell">
+                                <img src="assets/drivers/alonso.png" alt="" class="user-cell__avatar">
+                                <span>Fernando Alonso</span>
+                            </div>
+                        </th>
+                        <td>fernando@astonmartin.com</td>
+                        <td><span class="badge badge--user">Usuario</span></td>
+                        <td><span class="badge badge--active">Activo</span></td>
+                        <td>Hace 3 horas</td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Editar Fernando Alonso">Editar</button>
+                                <button type="button" class="btn btn--danger btn--sm" aria-label="Eliminar Fernando Alonso">Eliminar</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">
+                            <div class="user-cell">
+                                <img src="assets/drivers/rusell.png" alt="" class="user-cell__avatar">
+                                <span>George Russell</span>
+                            </div>
+                        </th>
+                        <td>george@mercedes.com</td>
+                        <td><span class="badge badge--moderator">Moderador</span></td>
+                        <td><span class="badge badge--active">Activo</span></td>
+                        <td>Hace 5 horas</td>
+                        <td>
+                            <div class="actions">
+                                <button type="button" class="btn btn--ghost btn--sm" aria-label="Editar George Russell">Editar</button>
+                                <button type="button" class="btn btn--danger btn--sm" aria-label="Eliminar George Russell">Eliminar</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <nav class="pagination" aria-label="Paginación de usuarios">
+            <ul>
+                <li><button type="button" aria-label="Página anterior" disabled>« Anterior</button></li>
+                <li><button type="button" aria-current="page">1</button></li>
+                <li><button type="button" aria-label="Página 2">2</button></li>
+                <li><button type="button" aria-label="Página 3">3</button></li>
+                <li><button type="button" aria-label="Página siguiente">Siguiente »</button></li>
+            </ul>
+        </nav>
+    </main>
+
+</body>
+</html>

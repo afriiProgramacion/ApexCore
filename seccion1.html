@@ -3,15 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
     <title>ApexCore | Sección 1</title>
-    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body class="academy-layout">
+<body class="dashboard-layout">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
     <aside class="sidebar">
-        <header class="sidebar-header">
-            <img src="assets/brand/img2.png" alt="ApexCore" class="sidebar-logo">
+        <header class="sidebar__header">
+            <img src="assets/brand/img2.png" alt="" class="sidebar__logo">
             <h1>ApexCore</h1>
         </header>
 
@@ -20,16 +22,22 @@
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="pilotos.html">Pilotos</a></li>
                 <li><a href="escuderias.html">Escuderías</a></li>
-                <li><a href="academia.html" class="active">Academia</a></li>
+                <li><a href="academia.html" aria-current="true">Academia</a></li>
             </ul>
         </nav>
 
-        <footer class="sidebar-footer">
+        <footer class="sidebar__footer">
+            <fieldset class="theme-picker">
+                <legend>Tema de esta página</legend>
+                <label><input type="radio" name="theme" id="theme-light"> Claro</label>
+                <label><input type="radio" name="theme" id="theme-dark"> Oscuro</label>
+                <label><input type="radio" name="theme" id="theme-system" checked> Sistema</label>
+            </fieldset>
             <a href="configuracion.html">Configuración</a>
         </footer>
     </aside>
 
-    <main class="academy">
+    <main id="contenido" class="academy">
 
         <header class="academy__header">
             <h2>APRENDE F1</h2>
@@ -57,43 +65,43 @@
                         <span class="lesson-path__label">EMPEZAR</span>
 
                         <a href="ejercicio1.html"
-                           class="lesson-node lesson-node--active"
-                           aria-label="Comenzar primera lección">
+                            class="lesson-node lesson-node--active"
+                            aria-label="Comenzar primera lección">
                             <img src="assets/academy/star.png" alt="">
                         </a>
                     </li>
 
                     <li class="lesson-path__step">
                         <button type="button" class="lesson-node lesson-node--locked"
-                                disabled aria-label="Lección 2 bloqueada">
+                            disabled aria-label="Lección 2 bloqueada">
                             <img src="assets/academy/libro.png" alt="">
                         </button>
                     </li>
 
                     <li class="lesson-path__step">
                         <button type="button" class="lesson-node lesson-node--locked"
-                                disabled aria-label="Lección 3 bloqueada">
+                            disabled aria-label="Lección 3 bloqueada">
                             <img src="assets/academy/candado.png" alt="">
                         </button>
                     </li>
 
                     <li class="lesson-path__step">
                         <button type="button" class="lesson-node lesson-node--locked"
-                                disabled aria-label="Lección 4 bloqueada">
+                            disabled aria-label="Lección 4 bloqueada">
                             <img src="assets/academy/star.png" alt="">
                         </button>
                     </li>
 
                     <li class="lesson-path__step">
                         <button type="button" class="lesson-node lesson-node--locked"
-                                disabled aria-label="Lección 5 bloqueada">
+                            disabled aria-label="Lección 5 bloqueada">
                             <img src="assets/academy/bandera-cuadros.png" alt="">
                         </button>
                     </li>
 
                     <li class="lesson-path__step">
                         <button type="button" class="lesson-node lesson-node--reward"
-                                disabled aria-label="Recompensa final bloqueada">
+                            disabled aria-label="Recompensa final bloqueada">
                             <img src="assets/academy/trofeo.png" alt="">
                         </button>
                     </li>

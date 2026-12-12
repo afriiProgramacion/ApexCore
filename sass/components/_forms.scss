@@ -1,0 +1,348 @@
+// ======================================================
+// APEXCORE — FORMS COMPONENT
+// ======================================================
+
+@use "../settings/tokens" as *;
+@use "../tools/mixins" as *;
+
+@layer components {
+  .form-header {
+    text-align: center;
+    margin-bottom: var(--spacing-8);
+
+    h2 {
+      margin-bottom: var(--spacing-2);
+    }
+
+    p {
+      color: var(--text-secondary);
+    }
+  }
+
+  .form {
+    max-width: 30rem;
+    margin: 0 auto;
+  }
+
+  .form-field {
+    margin-bottom: var(--spacing-6);
+
+    &--checkbox {
+      margin-bottom: var(--spacing-8);
+    }
+
+    &--inline {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-4);
+      flex-wrap: wrap;
+
+      label {
+        margin-right: var(--spacing-2);
+      }
+    }
+  }
+
+  .form-field > label:not(.checkbox, .radio),
+  .form-field > legend {
+    display: block;
+    margin-bottom: var(--spacing-2);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--text-primary);
+  }
+
+  .form-field__hint {
+    margin-top: var(--spacing-1);
+    font-size: var(--font-size-xs);
+    color: var(--text-tertiary);
+  }
+
+  .form-field__error {
+    display: block;
+    margin-top: var(--spacing-1);
+    font-size: var(--font-size-xs);
+    color: var(--status-error);
+  }
+
+  .form-field:not(:has(:user-invalid, [aria-invalid="true"])) .form-field__error {
+    display: none;
+  }
+
+  .form-field__password {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .form-field__password input {
+    flex: 1;
+    padding-right: 3rem;
+  }
+
+  .password-toggle {
+    position: absolute;
+    right: var(--spacing-3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-tertiary);
+    border-radius: var(--radius-md);
+
+    &:hover {
+      color: var(--text-primary);
+      background-color: light-dark(var(--neutral-100), var(--neutral-800));
+    }
+  }
+
+  .password-toggle__icon {
+    display: block;
+    width: 1.25rem;
+    height: 1.25rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'%3E%3Cpath d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  [aria-pressed="true"] .password-toggle__icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'%3E%3Cpath d='M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24'/%3E%3Cline x1='1' y1='1' x2='23' y2='23'/%3E%3C/svg%3E");
+  }
+
+  .checkbox-group,
+  .radio-group,
+  .switch-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+  }
+
+  .checkbox,
+  .radio {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-3);
+    cursor: pointer;
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
+
+    input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+  }
+
+  .checkbox__box,
+  .radio__box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 1.25rem;
+    height: 1.25rem;
+    border: var(--border-width-thin) solid var(--border-default);
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-surface);
+    transition: all var(--transition-fast);
+
+    &::after {
+      content: '';
+      display: none;
+      width: 0.625rem;
+      height: 0.625rem;
+      background-color: var(--neutral-0);
+    }
+  }
+
+  .radio__box {
+    border-radius: var(--radius-full);
+
+    &::after {
+      width: 0.5rem;
+      height: 0.5rem;
+      border-radius: var(--radius-full);
+    }
+  }
+
+  .checkbox input:checked + .checkbox__box,
+  .radio input:checked + .radio__box {
+    background-color: var(--color-apex-red);
+    border-color: var(--color-apex-red);
+
+    &::after {
+      display: block;
+    }
+  }
+
+  .checkbox input:focus-visible + .checkbox__box,
+  .radio input:focus-visible + .radio__box {
+    outline: 0.1875rem solid var(--color-apex-red);
+    outline-offset: 0.125rem;
+  }
+
+  .switch {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    cursor: pointer;
+
+    input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+  }
+
+  .switch__label {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    cursor: pointer;
+  }
+
+  .switch__track {
+    position: relative;
+    flex-shrink: 0;
+    width: 2.75rem;
+    height: 1.5rem;
+    background-color: var(--neutral-300);
+    border-radius: var(--radius-full);
+    transition: background-color var(--transition-fast);
+  }
+
+  .switch__thumb {
+    position: absolute;
+    top: 0.0625rem;
+    left: 0.0625rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    background-color: var(--neutral-0);
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-fast);
+  }
+
+  .switch input:checked + .switch__label .switch__track {
+    background-color: var(--color-apex-red);
+  }
+
+  .switch input:checked + .switch__label .switch__thumb {
+    transform: translateX(1.25rem);
+  }
+
+  .switch input:focus-visible + .switch__label .switch__track {
+    outline: 0.1875rem solid var(--color-apex-red);
+    outline-offset: 0.125rem;
+  }
+
+  .form-select {
+    @include form-field-base;
+    border-color: var(--text-secondary);
+  }
+
+  .form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-3);
+    margin-top: var(--spacing-8);
+    justify-content: center;
+
+    .btn {
+      flex: 1 1 auto;
+      min-width: 8.75rem;
+    }
+  }
+
+  .form-footer {
+    margin-top: var(--spacing-6);
+    text-align: center;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+  }
+
+  .form--settings {
+    max-width: 40rem;
+  }
+
+  .avatar-upload {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-4);
+
+    @include until('md') {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  .avatar-upload__preview {
+    width: 5rem;
+    height: 5rem;
+    object-fit: cover;
+    border-radius: var(--radius-full);
+    border: var(--border-width-thin) solid var(--border-default);
+  }
+
+  .avatar-upload__input {
+    @include visually-hidden;
+  }
+
+  .avatar-upload:focus-within label {
+    outline: var(--border-width-medium) solid var(--text-primary);
+  }
+
+  .form-field__warning {
+    padding: var(--spacing-3);
+    background: light-dark(var(--amber-50), var(--neutral-800));
+    color: var(--text-primary);
+  }
+
+  .form-field :where(input:not([type="checkbox"], [type="radio"], [type="file"]), textarea, select),
+  .component-card__preview > input,
+  .component-card__preview .form-field__password input {
+    @include form-field-base;
+    min-width: 0;
+    border-radius: var(--radius-md);
+    border-color: var(--text-secondary);
+
+    &:hover {
+      border-color: var(--text-primary);
+    }
+
+    &:user-invalid, &[aria-invalid="true"] {
+      border-color: var(--status-error);
+    }
+
+    &:disabled {
+      background-color: var(--bg-canvas);
+      cursor: not-allowed;
+    }
+  }
+
+  .form-field__password input {
+    padding-right: var(--spacing-12);
+  }
+
+  .switch__track, .checkbox__box, .radio__box {
+    border: var(--border-width-thin) solid var(--text-secondary);
+  }
+
+  .password-toggle__icon {
+    background-color: var(--neutral-0);
+    border-radius: var(--radius-full);
+  }
+
+  .checkbox input:user-invalid + .checkbox__box {
+    border: var(--border-width-medium) solid var(--status-error);
+  }
+
+  .checkbox:hover .checkbox__box, .radio:hover .radio__box, .switch:hover .switch__track {
+    border-color: var(--text-primary);
+  }
+}

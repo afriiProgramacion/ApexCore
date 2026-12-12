@@ -1,0 +1,217 @@
+@use "../tools/mixins" as *;
+
+@layer components {
+  .admin-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-4);
+    margin-bottom: var(--spacing-6);
+    flex-wrap: wrap;
+
+    h2 {
+      margin: 0;
+    }
+  }
+
+  .admin-header__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    flex-wrap: wrap;
+  }
+
+  .search-input--sm {
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    padding: var(--spacing-2) var(--spacing-3);
+    font-size: var(--font-size-sm);
+  }
+
+  .admin-table__wrapper {
+    overflow-x: auto;
+    border-radius: var(--radius-xl);
+    border: var(--border-width-thin) solid var(--border-default);
+    background-color: var(--bg-surface);
+  }
+
+  .admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 54rem;
+    overflow-wrap: normal;
+    font-size: var(--font-size-sm);
+
+    th,
+    td {
+      padding: var(--spacing-3) var(--spacing-4);
+      text-align: left;
+      border-bottom: var(--border-width-thin) solid var(--border-default);
+    }
+
+    thead th {
+      font-weight: var(--font-weight-semibold);
+      color: var(--text-secondary);
+      background-color: var(--bg-canvas);
+      white-space: nowrap;
+    }
+
+    tbody th {
+      font-weight: var(--font-weight-semibold);
+    }
+
+    tbody tr:last-child > * {
+      border-bottom: none;
+    }
+
+    tbody tr:hover, tbody tr:focus-within {
+      background-color: light-dark(var(--neutral-50), var(--neutral-800));
+    }
+  }
+
+  .user-cell {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+
+    &__avatar {
+      width: 2rem;
+      height: 2rem;
+      object-fit: cover;
+      border-radius: var(--radius-full);
+    }
+  }
+
+  .message-row {
+    &--unread {
+      th strong {
+        font-weight: var(--font-weight-bold);
+      }
+    }
+  }
+
+  .message-row__preview {
+    margin: 0;
+    font-size: var(--font-size-xs);
+    color: var(--text-tertiary);
+  }
+
+  .actions {
+    display: flex;
+    gap: var(--spacing-2);
+  }
+
+  .pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--spacing-8);
+
+    ul {
+      padding: 0;
+      justify-content: center;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--spacing-1);
+    }
+
+    button {
+      background: transparent;
+      border: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: min(100%, 2.5rem);
+      min-height: 2.5rem;
+      padding: 0 var(--spacing-3);
+      font-size: var(--font-size-sm);
+      font-weight: var(--font-weight-medium);
+      color: var(--text-primary);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+
+      &:hover {
+        color: var(--text-inverse);
+        background-color: var(--color-apex-red);
+        text-decoration: none;
+      }
+
+      &[aria-current] {
+        color: var(--text-inverse);
+        background-color: var(--color-apex-red);
+      }
+
+      &:disabled {
+        color: var(--text-secondary);
+        pointer-events: none;
+
+        &:hover {
+          color: var(--text-secondary);
+          background-color: transparent;
+        }
+      }
+    }
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--spacing-1) var(--spacing-2);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+
+    &--admin {
+      background-color: var(--red-100);
+      color: var(--red-800);
+    }
+
+    &--moderator {
+      background-color: var(--amber-50);
+      color: var(--neutral-800);
+    }
+
+    &--user {
+      background-color: var(--blue-100);
+      color: var(--blue-800);
+    }
+
+    &--active {
+      background-color: var(--green-50);
+      color: var(--neutral-800);
+    }
+
+    &--inactive {
+      background-color: var(--neutral-200);
+      color: var(--neutral-800);
+    }
+
+    &--new {
+      background-color: var(--red-100);
+      color: var(--red-800);
+    }
+
+    &--read {
+      background-color: var(--blue-100);
+      color: var(--blue-800);
+    }
+
+    &--replied {
+      background-color: var(--green-50);
+      color: var(--neutral-800);
+    }
+
+    &--archived {
+      background-color: var(--neutral-200);
+      color: var(--neutral-800);
+    }
+
+  }
+
+  .admin-header__actions {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+}

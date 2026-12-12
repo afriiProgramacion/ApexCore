@@ -1,192 +1,199 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/main.css">
     <title>ApexCore | Pilotos</title>
 </head>
-<body class="dashboard-layout pilots-layout">
+<body class="dashboard-layout">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <aside class="sidebar">
-        <header class="sidebar-header">
-            <img src="assets/brand/img2.png" alt="ApexCore - Lo mejor para los fans" class="sidebar-logo">
+        <header class="sidebar__header">
+            <img src="assets/brand/img2.png" alt="" class="sidebar__logo">
             <h1>ApexCore</h1>
         </header>
 
         <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
-                <li><a href="pilotos.html" class="active" aria-current="page">Pilotos</a></li>
+                <li><a href="pilotos.html" aria-current="page">Pilotos</a></li>
+                <li><a href="escuderias.html">Escuderías</a></li>
                 <li><a href="academia.html">Academia</a></li>
             </ul>
         </nav>
-        <footer class="sidebar-footer">
+        <footer class="sidebar__footer">
+            <fieldset class="theme-picker">
+                <legend>Tema de esta página</legend>
+                <label><input type="radio" name="theme" id="theme-light"> Claro</label>
+                <label><input type="radio" name="theme" id="theme-dark"> Oscuro</label>
+                <label><input type="radio" name="theme" id="theme-system" checked> Sistema</label>
+            </fieldset>
             <a href="configuracion.html">Configuración</a>
         </footer>
     </aside>
 
-    <main class="pilots-main">
-        <section class="pilots-grid">
-            <article class="card card-driver card-redbull">
-                <img src="assets/drivers/verstappen.jpeg" alt="Max Verstappen">
-                <h3>Max Verstappen</h3>
-                <p>Red Bull</p>
-                <span>341 PTS</span>
+    <main id="contenido">
+        <header class="dashboard-header">
+            <h2>Pilotos</h2>
+            <form class="search-form" role="search">
+                <input type="search" class="search-input"
+                placeholder="Buscar..."
+                aria-label="Buscar en ApexCore">
+            </form>
+
+            <a href="configuracion.html#perfil" class="profile-link">
+                <img src="assets/drivers/sainz.jpeg"
+                alt="Mi perfil"
+                class="profile-avatar">
+            </a>
+        </header>
+        <section aria-label="Pilotos" class="pilots-grid">
+            <article class="card-driver card-driver--red-bull">
+                <img class="card-driver__photo" src="assets/drivers/verstappen.jpeg" alt="">
+                <h3 class="card-driver__name">Max Verstappen</h3>
+                <p class="card-driver__team">Red Bull</p>
+                <span class="card-driver__points">341 PTS</span>
             </article>
-            <article class="card card-driver card-redbull">
-                <img src="assets/drivers/hadjar.jpeg" alt="Isack Hadjar">
-                <h3>Isack Hadjar</h3>
-                <p>Red Bull</p>
-                <span>130 PTS</span>
+            <article class="card-driver card-driver--red-bull">
+                <img class="card-driver__photo" src="assets/drivers/hadjar.jpeg" alt="">
+                <h3 class="card-driver__name">Isack Hadjar</h3>
+                <p class="card-driver__team">Red Bull</p>
+                <span class="card-driver__points">130 PTS</span>
             </article>
 
-            <article class="card card-driver card-cadillac">
-                <img src="assets/drivers/checoperez.jpeg" alt="Sergio Pérez">
-                <h3>Sergio Pérez</h3>
-                <p>Cadillac</p>
-                <span>0 PTS</span>
+            <article class="card-driver card-driver--cadillac">
+                <img class="card-driver__photo" src="assets/drivers/checoperez.jpeg" alt="">
+                <h3 class="card-driver__name">Sergio Pérez</h3>
+                <p class="card-driver__team">Cadillac</p>
+                <span class="card-driver__points">0 PTS</span>
             </article>
-            <article class="card card-driver card-cadillac">
-                <img src="assets/drivers/bottas.jpeg" alt="Valtteri Bottas">
-                <h3>Valtteri Bottas</h3>
-                <p>Cadillac</p>
-                <span>0 PTS</span>
-            </article>
-
-            <article class="card card-driver card-mercedes">
-                <img src="assets/drivers/rusell.jpeg" alt="George Russell">
-                <h3>George Russell</h3>
-                <p>Mercedes</p>
-                <span>294 PTS</span>
-            </article>
-            <article class="card card-driver card-mercedes">
-                <img src="assets/drivers/antonelli.jpeg" alt="Kimi Antonelli">
-                <h3>Kimi Antonelli</h3>
-                <p>Mercedes</p>
-                <span>442 PTS</span>
+            <article class="card-driver card-driver--cadillac">
+                <img class="card-driver__photo" src="assets/drivers/bottas.jpeg" alt="">
+                <h3 class="card-driver__name">Valtteri Bottas</h3>
+                <p class="card-driver__team">Cadillac</p>
+                <span class="card-driver__points">0 PTS</span>
             </article>
 
-
-            <article class="card card-driver card-ferrari">
-                <img src="assets/drivers/leclerc.jpeg" alt="Charles Leclerc">
-                <h3>Charles Leclerc</h3>
-                <p>Ferrari</p>
-                <span>262 PTS</span>
+            <article class="card-driver card-driver--mercedes">
+                <img class="card-driver__photo" src="assets/drivers/rusell.jpeg" alt="">
+                <h3 class="card-driver__name">George Russell</h3>
+                <p class="card-driver__team">Mercedes</p>
+                <span class="card-driver__points">294 PTS</span>
             </article>
-            <article class="card card-driver card-ferrari">
-                <img src="assets/drivers/hamilton.jpeg" alt="Lewis Hamilton">
-                <h3>Lewis Hamilton</h3>
-                <p>Ferrari</p>
-                <span>283 PTS</span>
-            </article>
-
-
-            <article class="card card-driver card-mclaren">
-                <img src="assets/drivers/norris.jpeg" alt="Lando Norris">
-                <h3>Lando Norris</h3>
-                <p>McLaren</p>
-                <span>284 PTS</span>
-            </article>
-            <article class="card card-driver card-mclaren">
-                <img src="assets/drivers/piastri.jpeg" alt="Oscar Piastri">
-                <h3>Oscar Piastri</h3>
-                <p>McLaren</p>
-                <span>200 PTS</span>
+            <article class="card-driver card-driver--mercedes">
+                <img class="card-driver__photo" src="assets/drivers/antonelli.jpeg" alt="">
+                <h3 class="card-driver__name">Kimi Antonelli</h3>
+                <p class="card-driver__team">Mercedes</p>
+                <span class="card-driver__points">442 PTS</span>
             </article>
 
-            <article class="card card-driver card-aston-martin">
-                <img src="assets/drivers/Alonso.jpeg" alt="Fernando Alonso">
-                <h3>Fernando Alonso</h3>
-                <p>Aston Martin</p>
-                <span>7 PTS</span>
+            <article class="card-driver card-driver--ferrari">
+                <img class="card-driver__photo" src="assets/drivers/leclerc.jpeg" alt="">
+                <h3 class="card-driver__name">Charles Leclerc</h3>
+                <p class="card-driver__team">Ferrari</p>
+                <span class="card-driver__points">262 PTS</span>
             </article>
-            <article class="card card-driver card-aston-martin">
-                <img src="assets/drivers/stroll.jpeg" alt="Lance Stroll">
-                <h3>Lance Stroll</h3>
-                <p>Aston Martin</p>
-                <span>0 PTS</span>
-            </article>
-
-            <article class="card card-driver card-williams">
-                <img src="assets/drivers/albon.jpeg" alt="Alex Albon">
-                <h3>Alex Albon</h3>
-                <p>Williams</p>
-                <span>5 PTS</span>
-            </article>
-            <article class="card card-driver card-williams">
-                <img src="assets/drivers/carlossainz.jpeg" alt="Carlos Sainz">
-                <h3>Carlos Sainz</h3>
-                <p>Williams</p>
-                <span>11 PTS</span>
+            <article class="card-driver card-driver--ferrari">
+                <img class="card-driver__photo" src="assets/drivers/hamilton.jpeg" alt="">
+                <h3 class="card-driver__name">Lewis Hamilton</h3>
+                <p class="card-driver__team">Ferrari</p>
+                <span class="card-driver__points">283 PTS</span>
             </article>
 
-            <article class="card card-driver card-alpine">
-                <img src="assets/drivers/gasli.jpeg" alt="Pierre Gasly">
-                <h3>Pierre Gasly</h3>
-                <p>Alpine</p>
-                <span>54 PTS</span>
+            <article class="card-driver card-driver--mclaren">
+                <img class="card-driver__photo" src="assets/drivers/norris.jpeg" alt="">
+                <h3 class="card-driver__name">Lando Norris</h3>
+                <p class="card-driver__team">McLaren</p>
+                <span class="card-driver__points">284 PTS</span>
             </article>
-            <article class="card card-driver card-alpine">
-                <img src="assets/drivers/colapinto.jpeg" alt="Franco Colapinto">
-                <h3>Franco Colapinto</h3>
-                <p>Alpine</p>
-                <span>35 PTS</span>
-            </article>
-
-            <article class="card card-driver card-haas">
-                <img src="assets/drivers/ocon.jpeg" alt="Esteban Ocon">
-                <h3>Esteban Ocon</h3>
-                <p>Haas</p>
-                <span>7 PTS</span>
-            </article>
-            <article class="card card-driver card-haas">
-                <img src="assets/drivers/Bearman.jpeg" alt="Oliver Bearman">
-                <h3>Oliver Bearman</h3>
-                <p>Haas</p>
-                <span>24 PTS</span>
+            <article class="card-driver card-driver--mclaren">
+                <img class="card-driver__photo" src="assets/drivers/piastri.jpeg" alt="">
+                <h3 class="card-driver__name">Oscar Piastri</h3>
+                <p class="card-driver__team">McLaren</p>
+                <span class="card-driver__points">200 PTS</span>
             </article>
 
-            <article class="card card-driver card-racing-bulls">
-                <img src="assets/drivers/linvlad.jpeg" alt="Arvid Lindblad">
-                <h3>Arvid Lindblad</h3>
-                <p>Racing Bulls</p>
-                <span>38 PTS</span>
+            <article class="card-driver card-driver--aston-martin">
+                <img class="card-driver__photo" src="assets/drivers/Alonso.jpeg" alt="">
+                <h3 class="card-driver__name">Fernando Alonso</h3>
+                <p class="card-driver__team">Aston Martin</p>
+                <span class="card-driver__points">7 PTS</span>
             </article>
-            <article class="card card-driver card-racing-bulls">
-                <img src="assets/drivers/lawson.jpeg" alt="Liam Lawson">
-                <h3>Liam Lawson</h3>
-                <p>Racing Bulls</p>
-                <span>91 PTS</span>
+            <article class="card-driver card-driver--aston-martin">
+                <img class="card-driver__photo" src="assets/drivers/stroll.jpeg" alt="">
+                <h3 class="card-driver__name">Lance Stroll</h3>
+                <p class="card-driver__team">Aston Martin</p>
+                <span class="card-driver__points">0 PTS</span>
             </article>
 
-            <article class="card card-driver card-audi">
-                <img src="assets/drivers/Hulkenberg.jpeg" alt="Nico Hülkenberg">
-                <h3>Nico Hülkenberg</h3>
-                <p>Audi</p>
-                <span>14 PTS</span>
+            <article class="card-driver card-driver--williams">
+                <img class="card-driver__photo" src="assets/drivers/albon.jpeg" alt="">
+                <h3 class="card-driver__name">Alex Albon</h3>
+                <p class="card-driver__team">Williams</p>
+                <span class="card-driver__points">5 PTS</span>
             </article>
-            <article class="card card-driver card-audi">
-                <img src="assets/drivers/Bortoleto.jpeg" alt="Gabriel Bortoleto">
-                <h3>Gabriel Bortoleto</h3>
-                <p>Audi</p>
-                <span>15 PTS</span>
+            <article class="card-driver card-driver--williams">
+                <img class="card-driver__photo" src="assets/drivers/carlossainz.jpeg" alt="">
+                <h3 class="card-driver__name">Carlos Sainz</h3>
+                <p class="card-driver__team">Williams</p>
+                <span class="card-driver__points">11 PTS</span>
+            </article>
+
+            <article class="card-driver card-driver--alpine">
+                <img class="card-driver__photo" src="assets/drivers/gasli.jpeg" alt="">
+                <h3 class="card-driver__name">Pierre Gasly</h3>
+                <p class="card-driver__team">Alpine</p>
+                <span class="card-driver__points">54 PTS</span>
+            </article>
+            <article class="card-driver card-driver--alpine">
+                <img class="card-driver__photo" src="assets/drivers/colapinto.jpeg" alt="">
+                <h3 class="card-driver__name">Franco Colapinto</h3>
+                <p class="card-driver__team">Alpine</p>
+                <span class="card-driver__points">35 PTS</span>
+            </article>
+
+            <article class="card-driver card-driver--haas">
+                <img class="card-driver__photo" src="assets/drivers/ocon.jpeg" alt="">
+                <h3 class="card-driver__name">Esteban Ocon</h3>
+                <p class="card-driver__team">Haas</p>
+                <span class="card-driver__points">7 PTS</span>
+            </article>
+            <article class="card-driver card-driver--haas">
+                <img class="card-driver__photo" src="assets/drivers/Bearman.jpeg" alt="">
+                <h3 class="card-driver__name">Oliver Bearman</h3>
+                <p class="card-driver__team">Haas</p>
+                <span class="card-driver__points">24 PTS</span>
+            </article>
+
+            <article class="card-driver card-driver--racing-bulls">
+                <img class="card-driver__photo" src="assets/drivers/linvlad.jpeg" alt="">
+                <h3 class="card-driver__name">Arvid Lindblad</h3>
+                <p class="card-driver__team">Racing Bulls</p>
+                <span class="card-driver__points">38 PTS</span>
+            </article>
+            <article class="card-driver card-driver--racing-bulls">
+                <img class="card-driver__photo" src="assets/drivers/lawson.jpeg" alt="">
+                <h3 class="card-driver__name">Liam Lawson</h3>
+                <p class="card-driver__team">Racing Bulls</p>
+                <span class="card-driver__points">91 PTS</span>
+            </article>
+
+            <article class="card-driver card-driver--audi">
+                <img class="card-driver__photo" src="assets/drivers/Hulkenberg.jpeg" alt="">
+                <h3 class="card-driver__name">Nico Hülkenberg</h3>
+                <p class="card-driver__team">Audi</p>
+                <span class="card-driver__points">14 PTS</span>
+            </article>
+            <article class="card-driver card-driver--audi">
+                <img class="card-driver__photo" src="assets/drivers/Bortoleto.jpeg" alt="">
+                <h3 class="card-driver__name">Gabriel Bortoleto</h3>
+                <p class="card-driver__team">Audi</p>
+                <span class="card-driver__points">15 PTS</span>
             </article>
         </section>
     </main>
 
-    <aside class="dashboard-panel">
-        <header class="dashboard-header">
-            <form class="search-form" role="search">
-                <input type="search" class="search-input"
-                       placeholder="Buscar..."
-                       aria-label="Buscar en ApexCore">
-            </form>
-
-            <a href="perfil.html" class="profile-link">
-                <img src="assets/drivers/sainz.jpeg"
-                     alt="Mi perfil"
-                     class="profile-avatar">
-            </a>
-        </header>
-    </aside>
 </body>
 </html>

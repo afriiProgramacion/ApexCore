@@ -1,0 +1,62 @@
+@use "../tools/mixins" as *;
+
+@layer objects {
+  .dashboard-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
+
+    @include from('lg') {
+      grid-template-columns: 15rem minmax(0, 1fr);
+      grid-template-rows: auto;
+    }
+  }
+
+  .dashboard-layout:has(.dashboard-panel) {
+    @include from('xl') {
+      grid-template-columns: 15rem minmax(0, 1fr) 18.75rem;
+    }
+  }
+
+  .dashboard-panel {
+    display: grid;
+    gap: var(--spacing-4);
+    padding: var(--spacing-4);
+    min-width: 0;
+    align-content: start;
+
+    @include from('md') {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      .dashboard-header {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @include from('lg') {
+      grid-column: 2;
+    }
+
+    @include from('xl') {
+      grid-column: 3;
+      grid-template-columns: minmax(0, 1fr);
+      padding-top: var(--spacing-8);
+    }
+  }
+
+  .dashboard-layout > main {
+    padding: var(--spacing-4);
+    min-width: 0;
+
+    @include from('md') {
+      padding: var(--spacing-6);
+    }
+  }
+
+  .dashboard-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-5);
+  }
+}

@@ -1,214 +1,69 @@
-@use "../settings/variables" as *;
+// ======================================================
+// APEXCORE — CARDS COMPONENT
+// ======================================================
 
-.card {
-    border-radius: $radius-xl;
+@use "../settings/tokens" as *;
+@use "../tools/mixins" as *;
+
+@layer components {
+  .card-driver {
+    border-radius: var(--radius-xl);
     overflow: hidden;
-    box-shadow: $shadow-lg;
-    
-}
+    box-shadow: var(--shadow-lg);
 
-.card-driver {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: $spacing-4;
-    gap: $spacing-2;
-    color: $apexcore-text-inverse;
-    width: 330px;
-    height: 403px;
-    font-size: $font-size-2xl;
-    text-align: center;
-    line-height: $line-height-tight;
-    font-weight: $font-weight-bold;
-
-    img {
-    display: block;
-    width: 160px;
-    aspect-ratio: 1/1;
-    object-fit: cover;
-    margin: 0;
-    border-radius: $radius-full;
-    
-}
-
-    h3 {
-        margin: 0;
-        color: inherit;
-        font-size: $font-size-4xl;
-        font-weight: $font-weight-bold;
-        text-align: center;
-    }
-    p {
-        margin: 0;
-        color: inherit;
-        font-size: $font-size-lg;
-        font-weight: $font-weight-regular;
-    }
-    span {
-        margin: 0;
-        color: inherit;
-        font-size: $font-size-3xl;
-        font-weight: $font-weight-bold;
-    }
-}
-
-.card-mercedes {
-    background: linear-gradient(45deg, $team-mercedes, $neutral-950 75%);
-}
-.card-redbull {
-    background: linear-gradient(45deg, $team-red-bull, $neutral-950 75%);
-}
-.card-ferrari {
-    background: linear-gradient(45deg, $team-ferrari, $neutral-950 75%);
-}
-.card-mclaren {
-    background: linear-gradient(45deg, $team-mclaren, $neutral-950 75%);
-}
-.card-aston-martin {
-    background: linear-gradient(45deg, $team-aston-martin, $neutral-950 75%);
-}
-.card-williams {
-    background: linear-gradient(45deg, $team-williams, $neutral-950 75%);
-}
-.card-alpine {
-    background: linear-gradient(45deg, $team-alpine, $neutral-950 75%);
-}
-.card-haas {
-    background: linear-gradient(45deg, $team-haas, $neutral-950 75%);
-}
-.card-racing-bulls {
-    background: linear-gradient(45deg, $team-racing-bulls, $neutral-950 75%);
-}
-.card-audi {
-    background: linear-gradient(45deg, $team-audi, $neutral-950 75%);
-}
-.card-cadillac {
-    background: linear-gradient(45deg, $team-cadillac, $neutral-950 75%);
-}
-
-.drivers-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: $spacing-4;
-    max-width: 1050px;
-    margin-inline: auto;
-}
-
-.world-champion {
-    background-color: transparent;
-    color: $apexcore-text-inverse;
-    border-radius: 0;
-    padding: $spacing-2;
+    padding: var(--spacing-4);
+    gap: var(--spacing-2);
+    color: var(--text-inverse);
     width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: $spacing-2;
-    margin-top: $spacing-2;
-    padding-top: $spacing-2;
-    margin-bottom: 0;
-
-    .champion-content {
-        display: flex;
-        align-items: flex-start;
-        gap: $spacing-2;
-        width: 100%;
-
-        .champion-info {
-        display: flex;
-        flex-direction: column;
-        gap: $spacing-1;
-        margin: 0;
-        text-align: left;
-        flex: 1;
-        min-width: 0;
-    }
-
-
-    .champion-image {
-        width: 48px;
-        aspect-ratio: 1/1;
-        object-fit: cover;
-        border-radius: $radius-full;
-        flex-shrink: 0;
-    }
-    }
-
-    
-
-    .champion-name {
-        font-size: $font-size-sm;
-        color: $neutral-0;
-        margin: 0;
-        font-weight: $font-weight-bold;
-    }
-
-    .champion-description {
-        font-size: $font-size-xs;
-        color: $neutral-200;
-        margin: 0;
-        font-weight: $font-weight-regular;
-    }
-
-    h2 {
-        margin: 0;
-        font-size: $font-size-lg;
-        font-weight: $font-weight-bold;
-        color: $neutral-0;
-        text-align: center;
-        text-transform: uppercase;
-    }
-
-    
-}
-.next-gp {
-    display: flex;
-    align-items: center;
-    background-color: $apexcore-background-sidebar;
-    border-radius: $radius-xl;
-    padding: $spacing-3;
-    gap: $spacing-4;
-    width: 100%;
-    max-width: 900px;
-    margin-inline: auto;
-    color: $apexcore-text-inverse;
-    overflow: hidden;
-
-
-    .next-gp-image {
-        width: 35%;
-        aspect-ratio: 16/9;
-        object-fit: cover;
-        border-radius: $radius-lg;
-        flex-shrink: 0;
-    }
-    .next-gp-info {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    flex: 1;
-    gap: $spacing-2;
+    max-width: 20.625rem;
+    justify-self: center;
+    min-height: 25.1875rem;
+    background-color: var(--neutral-950);
+    background-image: linear-gradient(45deg, color-mix(in srgb, var(--driver-color) 40%, var(--neutral-950)), var(--neutral-950) 75%);
+    font-size: var(--font-size-2xl);
     text-align: center;
+    line-height: var(--line-height-tight);
+    font-weight: var(--font-weight-bold);
 
-    h2 {
-        font-size: $font-size-xl;
-        font-weight: $font-weight-bold;
-        color: $apexcore-text-inverse;
-        margin: 0;
+    &__photo {
+      display: block;
+      width: 10rem;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      margin: 0;
+      border-radius: var(--radius-full);
     }
 
-    h3 {
-        font-size: $font-size-lg;
-        font-weight: $font-weight-semibold;
-        color: $apexcore-text-inverse;
-        margin: 0;
+    &__name {
+      margin: 0;
+      color: inherit;
+      font-size: clamp(var(--font-size-2xl), 3vw, var(--font-size-4xl));
+      font-weight: var(--font-weight-bold);
+      text-align: center;
     }
 
-    p {
-        font-size: $font-size-sm;
-        color: $neutral-200;
-        margin: 0;
+    &__team {
+      margin: 0;
+      color: inherit;
+      font-size: var(--font-size-lg);
+      font-weight: var(--font-weight-regular);
     }
-}
+
+    &__points {
+      margin: 0;
+      color: inherit;
+      font-size: var(--font-size-3xl);
+      font-weight: var(--font-weight-bold);
+    }
+  }
+
+  @each $team in red-bull, mercedes, ferrari, mclaren, aston-martin, alpine, williams, haas, racing-bulls, audi, cadillac {
+    .card-driver--#{$team} {
+      --driver-color: var(--team-#{$team});
+    }
+  }
 }

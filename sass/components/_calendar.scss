@@ -1,91 +1,60 @@
-@use "../settings/variables" as *;
+@use "../settings/tokens" as *;
 
-.race-calendar {
-    background-color: $apexcore-background-sidebar;
-    color: $apexcore-text-inverse;
-    border-radius: $radius-xl;
-    padding: $spacing-2;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    gap: $spacing-4;
+@layer components {
+  .race-calendar {
+      background-color: var(--bg-sidebar);
+      color: var(--text-inverse);
+      border-radius: var(--radius-xl);
+      padding: var(--spacing-2);
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-4);
 
-    h2 {
-        color: $apexcore-text-inverse;
-        font-size: $font-size-xl;
-        font-weight: $font-weight-bold;
-        text-align: center;
-        margin: 0;
-    }
+      &__title {
+          color: var(--text-inverse);
+          font-size: var(--font-size-xl);
+          font-weight: var(--font-weight-bold);
+          text-align: center;
+          margin: 0;
+      }
 
-    .race-subtitle {
-        margin: 0;
-        color: $neutral-400;
-        font-size: $font-size-sm;
-        text-align: center;
-    }
+      .race-calendar__subtitle {
+          margin: 0;
+          color: var(--neutral-400);
+          font-size: var(--font-size-sm);
+          text-align: center;
+      }
 
+  }
+
+  .race-calendar__list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-3);
+      max-height: 40.625rem;
+      overflow: auto;
+  }
+
+  .race-calendar__item {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-3);
+      padding: var(--spacing-3);
+      background-color: var(--neutral-900);
+      border-radius: var(--radius-md);
+      margin: 0;
+      color: var(--text-inverse);
+  }
+
+  .race-calendar__flag {
+      width: 2rem;
+      height: 1.5rem;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      flex-shrink: 0;
+  }
 }
-
-.race-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: $spacing-3;
-    max-height: 650px;
-    overflow: auto;
-}
-
-.race-item {
-    display: flex;
-    align-items: center;
-    gap: $spacing-3;
-    padding: $spacing-3;
-    background-color: $neutral-900;
-    border-radius: $radius-md;
-    margin: 0;
-    color: $apexcore-text-inverse;
-}
-
-.race-flag {
-    width: 32px;
-    height: 24px;
-    object-fit: cover;
-    border-radius: $radius-md;
-    flex-shrink: 0;
-}
-
-.race-date {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    font-size: $font-size-sm;
-    font-weight: $font-weight-bold;
-    min-width: 48px;
-    color: $apexcore-text-inverse;
-}
-
-.race-info {
-    display: flex;
-    flex-direction: column;
-    gap: $spacing-1;
-    flex: 1;
-
-
-    .race-round {
-    font-size: $font-size-xs;
-    color: $neutral-400;
-    text-transform: uppercase;
-    font-weight: $font-weight-medium;
-    
-    .race-name {
-        font-size: $font-size-md;
-        font-weight: $font-weight-bold;
-        color: $apexcore-text-inverse;
-        margin: 0;
-    }
-}
-}
-
