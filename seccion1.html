@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexCore | Sección 1</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="academy-layout">
+
+    <aside class="sidebar">
+        <header class="sidebar-header">
+            <img src="assets/brand/img2.png" alt="ApexCore" class="sidebar-logo">
+            <h1>ApexCore</h1>
+        </header>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pilotos.html">Pilotos</a></li>
+                <li><a href="escuderias.html">Escuderías</a></li>
+                <li><a href="academia.html" class="active">Academia</a></li>
+            </ul>
+        </nav>
+
+        <footer class="sidebar-footer">
+            <a href="configuracion.html">Configuración</a>
+        </footer>
+    </aside>
+
+    <main class="academy">
+
+        <header class="academy__header">
+            <h2>APRENDE F1</h2>
+        </header>
+
+        <section class="academy-unit">
+
+            <header class="academy-unit__header">
+                <p>SECCIÓN 1</p>
+                <h3>Los neumáticos</h3>
+            </header>
+
+            <div class="academy-unit__body">
+
+                <figure class="academy-character">
+                    <img src="assets/academy/Sainz_Kid.png" alt="Carlos Sainz">
+                    <figcaption class="academy-character__message">
+                        ¡Vamos a aprender!
+                    </figcaption>
+                </figure>
+
+                <ol class="lesson-path" aria-label="Lecciones de la sección 1">
+
+                    <li class="lesson-path__step">
+                        <span class="lesson-path__label">EMPEZAR</span>
+
+                        <a href="ejercicio1.html"
+                           class="lesson-node lesson-node--active"
+                           aria-label="Comenzar primera lección">
+                            <img src="assets/academy/star.png" alt="">
+                        </a>
+                    </li>
+
+                    <li class="lesson-path__step">
+                        <button type="button" class="lesson-node lesson-node--locked"
+                                disabled aria-label="Lección 2 bloqueada">
+                            <img src="assets/academy/libro.png" alt="">
+                        </button>
+                    </li>
+
+                    <li class="lesson-path__step">
+                        <button type="button" class="lesson-node lesson-node--locked"
+                                disabled aria-label="Lección 3 bloqueada">
+                            <img src="assets/academy/candado.png" alt="">
+                        </button>
+                    </li>
+
+                    <li class="lesson-path__step">
+                        <button type="button" class="lesson-node lesson-node--locked"
+                                disabled aria-label="Lección 4 bloqueada">
+                            <img src="assets/academy/star.png" alt="">
+                        </button>
+                    </li>
+
+                    <li class="lesson-path__step">
+                        <button type="button" class="lesson-node lesson-node--locked"
+                                disabled aria-label="Lección 5 bloqueada">
+                            <img src="assets/academy/bandera-cuadros.png" alt="">
+                        </button>
+                    </li>
+
+                    <li class="lesson-path__step">
+                        <button type="button" class="lesson-node lesson-node--reward"
+                                disabled aria-label="Recompensa final bloqueada">
+                            <img src="assets/academy/trofeo.png" alt="">
+                        </button>
+                    </li>
+
+                </ol>
+
+                <article class="academy-topic">
+                    <img src="assets/academy/neumaticos.png" alt="Compuestos de neumáticos de Fórmula 1">
+
+                    <h3>Los neumáticos</h3>
+
+                    <p>
+                        Aprende a identificar los diferentes compuestos
+                        y descubre cuándo se utiliza cada uno.
+                    </p>
+
+                    <progress value="0" max="5" aria-label="Progreso de la sección"></progress>
+
+                    <p>0 de 5 lecciones completadas</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <a href="academia.html" class="academy__back">
+            ← Volver a las secciones
+        </a>
+
+    </main>
+
+</body>
+</html>
