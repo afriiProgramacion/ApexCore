@@ -6,16 +6,9 @@
     container-type: inline-size;
     background: var(--bg-card);
     color: var(--text-primary);
-    border-top: var(--spacing-2) solid var(--team-color);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-sm);
     overflow: hidden;
-
-    @each $team in red-bull, mercedes, ferrari, mclaren, aston-martin, alpine, williams, haas, racing-bulls, audi, cadillac {
-      &--#{$team} {
-        --team-color: var(--team-#{$team});
-      }
-    }
 
     &--ferrari {
       --logo-filter: none;

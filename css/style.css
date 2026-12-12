@@ -1721,43 +1721,9 @@
     container-type: inline-size;
     background: var(--bg-card);
     color: var(--text-primary);
-    border-top: var(--spacing-2) solid var(--team-color);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-sm);
     overflow: hidden;
-  }
-  .card-team--red-bull {
-    --team-color: var(--team-red-bull);
-  }
-  .card-team--mercedes {
-    --team-color: var(--team-mercedes);
-  }
-  .card-team--ferrari {
-    --team-color: var(--team-ferrari);
-  }
-  .card-team--mclaren {
-    --team-color: var(--team-mclaren);
-  }
-  .card-team--aston-martin {
-    --team-color: var(--team-aston-martin);
-  }
-  .card-team--alpine {
-    --team-color: var(--team-alpine);
-  }
-  .card-team--williams {
-    --team-color: var(--team-williams);
-  }
-  .card-team--haas {
-    --team-color: var(--team-haas);
-  }
-  .card-team--racing-bulls {
-    --team-color: var(--team-racing-bulls);
-  }
-  .card-team--audi {
-    --team-color: var(--team-audi);
-  }
-  .card-team--cadillac {
-    --team-color: var(--team-cadillac);
   }
   .card-team--ferrari {
     --logo-filter: none;
