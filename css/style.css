@@ -209,6 +209,24 @@ h6 {
   gap: 16px;
 }
 
+.pilots-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.pilots-main {
+  min-width: 0;
+  padding: 24px;
+}
+
+.pilots-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
 .btn {
   display: flex;
   justify-content: center;

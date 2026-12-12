@@ -15,3 +15,21 @@
     padding-left: $spacing-4;
     gap: $spacing-4;
 }
+
+.pilots-layout {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+.pilots-main {
+    min-width: 0;
+    padding: $spacing-6;
+}
+
+.pilots-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: $spacing-4;
+    margin-top: $spacing-6;
+}
