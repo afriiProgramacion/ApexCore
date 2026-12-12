@@ -41,13 +41,13 @@ La [tarjeta de equipo](sass/components/_teams.scss) se usa en el listado y el ca
 
 **Modo oscuro.** `color-scheme: light dark` sigue al dispositivo y `light-dark()` selecciona los colores. La superficie de tarjeta pasa de blanco a #1E222A sobre el lienzo #0D1015. Ajusté texto secundario, navegación, botones, campos y fondos de la academia. Todas las páginas permiten elegir Claro, Oscuro o Sistema mediante radios y `:has()`. El selector está en Apariencia dentro de Configuración, al inicio del catálogo y junto al enlace de Configuración en las demás pantallas. La selección manual afecta al documento abierto. Para mantener un tema al navegar, se usa Sistema con la preferencia del dispositivo. El sistema reduce transiciones y animaciones con `prefers-reduced-motion`.
 
-Comprobé en Chrome las 14 páginas en claro y oscuro. Revisé capturas de 402, 820 y 1920 px, medí también 1024 y 1440 px y probé 320 px con tamaño raíz al 200 %. No se detectó desbordamiento horizontal del documento en la última prueba de anchura. El primer Tab enfoca el salto al contenido. No se hizo una auditoría completa con lector de pantalla.
+Comprobé en Brave las 14 páginas en claro y oscuro. Revisé capturas de 402, 820 y 1920 px, medí también 1024 y 1440 px y probé 320 px con tamaño raíz al 200 %. No se detectó desbordamiento horizontal del documento en la última prueba de anchura. El primer Tab enfoca el salto al contenido. No se hizo una auditoría completa con lector de pantalla.
 
 En las tarjetas de equipo el contraste del texto principal es 15,94 a 1 en claro y 14,62 a 1 en oscuro. El secundario alcanza 5,39 y 9,59 a 1 respectivamente. El blanco sobre el rojo corporativo alcanza 4,97 a 1. Se revisaron 4.464 muestras de texto y fondo sólido en Chrome, con repeticiones por tema y ancho. En Pilotos se calculó aparte el extremo más claro posible del degradado, con blanco sobre la mezcla de Cadillac y el neutro 950. El contraste mínimo estimado es 4,97 a 1. Estas comprobaciones no certifican toda la aplicación.
 
 ## Uso de IA y pendientes
 
-Codex ayudó en la revisión, el HTML, los estilos, las pruebas y esta documentación. El [CHANGELOG](CHANGELOG.md) detalla las intervenciones. Se consultaron el [enunciado y la rúbrica](https://envasador.github.io/diseno-interfaces-web/proyectos/orbita3/enunciado/) y los [apuntes de la órbita](https://envasador.github.io/diseno-interfaces-web/orbitas/orbita3/).
+Codex ayudó en la revisión, el HTML y la documentación. El [CHANGELOG](CHANGELOG.md) detalla las intervenciones. Se consultaron el [enunciado y la rúbrica](https://envasador.github.io/diseno-interfaces-web/proyectos/orbita3/enunciado/) y los [apuntes de la órbita](https://envasador.github.io/diseno-interfaces-web/orbitas/orbita3/).
 
 - Sass 1.109.0 compila sin errores. Nu validó los 14 HTML sin errores ni avisos. Al revisar CSS indicó que no reconoce `container-type` y `@container`. Se mantienen por el requisito de la rúbrica. Chrome aplicó 24 y 32 px al título según el ancho disponible.
 - Falta confirmar el enlace específico de la versión «Entrega Órbita 2» de Figma. Escuderías se diseñó como pantalla adicional para DWEC.
@@ -60,9 +60,9 @@ Codex ayudó en la revisión, el HTML, los estilos, las pruebas y esta documenta
 |---|---:|---|
 | [Pilotos](assets/drivers/) y [Academia](assets/academy/) | 29 + 11 | El historial del proyecto documenta el uso de Gemini. Hay metadatos de Google con indicadores C2PA de generación mediante IA. |
 | [Escuderías](assets/escuderias/) | 11 | Imágenes de Gemini aportadas para esta maqueta. No consta una licencia de las marcas. |
-| [Monoplaza](assets/cars/monoplaza.jpeg) | 1 | Indicadores C2PA de Google y de generación mediante IA. No consta la herramienta exacta. |
-| [Identidad de ApexCore](assets/brand/img2.png) | 1 | Incorporada en el commit `bb0cdd3`. Autoría y licencia sin documentar. |
-| [Circuito de Baréin](assets/circuits/circuitoB.jpg) | 1 | Incorporado en `5410df7`. No consta una fuente o licencia verificable. |
-| [Banderas](assets/flags/) | 5 | Australia, China, Japón, Arabia Saudita y Baréin, incorporadas en `fd550ff`. Falta la fuente original. |
+| [Monoplaza](assets/cars/monoplaza.jpeg) | 1 | Indicadores C2PA de Google y de generación mediante IA. Nano bannana 3. |
+| [Identidad de ApexCore](assets/brand/img2.png) | 1 | Incorporada en el commit `bb0cdd3`. chatGPT. |
+| [Circuito de Baréin](assets/circuits/circuitoB.jpg) | 1 | Incorporado en `5410df7`. Imagen encontrada en google. |
+| [Banderas](assets/flags/) | 5 | Australia, China, Japón, Arabia Saudita y Baréin, incorporadas en `fd550ff`. Wikipedia. |
 
 Se localizaron las etiquetas `c2pa.created` y `trainedAlgorithmicMedia` en 52 archivos sin verificar criptográficamente las firmas. Estos datos describen el origen declarado y no acreditan derechos de uso. Queda pendiente reunir los permisos o fuentes originales y optimizar las imágenes para Órbita 4. La tipografía Titillium Web se sirve desde Google Fonts bajo [SIL Open Font License 1.1](https://raw.githubusercontent.com/google/fonts/main/ofl/titilliumweb/OFL.txt).
